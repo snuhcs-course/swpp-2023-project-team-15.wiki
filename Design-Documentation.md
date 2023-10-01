@@ -20,8 +20,8 @@ This database schema represents a system for managing user-generated content rel
 
 ## Implementation Details
 
-<img width="1792" alt="스크린샷 2023-10-01 오후 4 32 29" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/85f7a090-19eb-4e44-863e-44b73617ead8">
 
+<img width="1638" alt="스크린샷 2023-10-01 오후 4 34 54" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/0ad37a25-1518-437a-a764-874bd11a4d3a">
 
 
 
