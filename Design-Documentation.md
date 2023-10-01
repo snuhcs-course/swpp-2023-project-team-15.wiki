@@ -1,1 +1,28 @@
-Design Documentation Content
+## System Architecture
+
+We will develop a 3-tier application comprising the presentation, application, and data tiers. 
+
+In the presentation tier, an Android application will be crafted using Java. 
+
+The backend, representing the application tier, will be hosted on Amazon EC2. The typical User API will mainly utilize Django, and machine learning classification will be powered by the Huggingface library and Pytorch. 
+
+For the data tier, we will use RDS with MySQL. Since users will upload images, AWS S3 will also be integrated.
+
+![output-onlinepngtools (1)](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/8436a864-2022-4b93-9c26-e0be4f6c29d2)
+
+## Class Diagrams and and Data Models
+
+![소개원실 (1)](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/bfcb30ce-8eb5-417e-afd7-aefc3d9081ac)
+
+The following diagram illustrates an Entity Relationship Diagram (ERD) outlining the Django models for our service. Each box corresponds to an individual model and delineates its associated fields. The arrows signify the relationships between the models, capturing the intricate connections within our system.
+
+This database schema represents a system for managing user-generated content related to restaurant experiences. Users can create posts about restaurants, with each post linked to a specific user and restaurant. Users can also establish relationships by following or being followed by other users. Additionally, users can get user tags identified through preference analysis AI, and posts can include multiple photos. The schema also includes a mechanism for users to like posts, creating a many-to-many relationship between users and posts.
+
+## Implementation Details
+
+<img width="1792" alt="스크린샷 2023-10-01 오후 4 32 29" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/85f7a090-19eb-4e44-863e-44b73617ead8">
+
+
+
+
+
