@@ -108,5 +108,8 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 ## Non-functional requirements
 
+WIP
+
 ## User Interface requirements
 
+WIP
