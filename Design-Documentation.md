@@ -23,6 +23,8 @@ This database schema represents a system for managing user-generated content rel
 
 <img width="1638" alt="스크린샷 2023-10-01 오후 4 34 54" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/0ad37a25-1518-437a-a764-874bd11a4d3a">
 
+Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
+
 
 
 
