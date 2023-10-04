@@ -40,6 +40,7 @@ Catch Table (including other food review applications) :
 
 
 - Use Case 1
+
 Goal | User wishes to write a new review
 -- | --
 Actor | User
