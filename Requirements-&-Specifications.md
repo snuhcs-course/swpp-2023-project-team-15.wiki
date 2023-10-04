@@ -38,15 +38,14 @@ Catch Table (including other food review applications) :
 
 ### Use Cases
 
-
 - Use Case 1
 
 Goal | User wishes to write a new review
 -- | --
 Actor | User
 Pre-condition | App is currently running, user at login screen
-Main Scenario | 1. User enters account and password 2. System verifies and logs user in. 3. System presents main screen. 4. User presses the “write” button * 5. System shows submission screen to the user. 6. User writes review, including mandatory details(photos, restaurant name) and submits. 7. System verifies and records the new review. 8. System shows success message to the user, then returns user to the main screen
-Extensions (error scenarios) | 2a. Account is not registered or password is incorrect     2a.1. System returns user to login screen.     2a.2. User backs out or tries again (backup-email?) 7a. Mandatory details do not exist in review     7a.1. System shows a “please fill in required details” message to the user     7a.2. User backs out, or tries again
+Main Scenario | 1. User enters account and password <br /> 2. System verifies and logs user in. <br /> 3. System presents main screen. <br /> 4. User presses the “write” button * <br /> 5. System shows submission screen to the user. <br /> 6. User writes review, including mandatory details(photos, restaurant name) and submits. <br /> 7. System verifies and records the new review. <br /> 8. System shows success message to the user, then returns user to the main screen
+Extensions (error scenarios) | 2a. Account is not registered or password is incorrect <br /> 2a.1. System returns user to login screen. <br /> 2a.2. User backs out or tries again (backup-email?) <br /> 7a. Mandatory details do not exist in review <br /> 7a.1. System shows a “please fill in required details” message to the user <br /> 7a.2. User backs out, or tries again
 
 - Use Case 2
 
@@ -54,9 +53,8 @@ Goal | User A wishes to follow another user B.
 -- | --
 Actor | User A
 Pre-condition | App is currently running, user at login screen
-Main Scenario | 1. User A enters account and password 2. System verifies and logs user in. 3. System presents main screen. 4. User A presses the “follow” button. * 5. System presents search screen with two modes of searching. (via tag or uid) 6. User A selects mode and enters uid or combination* of tags. 7. System finds match and presents results to the user. 8. User A presses result of user B. 9. System shows profile screen of user B to user A. 10. User A presses “follow” button. 11. System updates user A’s and user B’snew follow.
-Extensions (error scenarios) | 2a. Account is not registered or password is incorrect    2a.1. System returns user to login screen.    2a.2. User backs out or tries again (backup-email?) 7a. Match doesn’t exist    7a.1. System shows a “match doesn’t exist” message to the user.    7a.2. User backs out, or tries again.
-
+Main Scenario | 1. User A enters account and password <br /> 2. System verifies and logs user in. <br /> 3. System presents main screen. <br /> 4. User A presses the “follow” button. * <br /> 5. System presents search screen with two modes of searching. (via tag or uid) <br /> 6. User A selects mode and enters uid or combination* of tags. <br /> 7. System finds match and presents results to the user. <br /> 8. User A presses result of user B. <br /> 9. System shows profile screen of user B to user A. <br /> 10. User A presses “follow” button. <br /> 11. System updates user A’s and user B’s new follow.
+Extensions (error scenarios) | 2a. Account is not registered or password is incorrect <br /> 2a.1. System returns user to login screen. <br /> 2a.2. User backs out or tries again (backup-email?) <br /> 7a. Match doesn’t exist <br /> 7a.1. System shows a “match doesn’t exist” message to the user. <br /> 7a.2. User backs out, or tries again.
 
 - Use Case 3
 
@@ -64,8 +62,8 @@ Goal | User wishes to edit personal profile
 -- | --
 Actor | User
 Pre-condition | User is currently on main screen
-Main Scenario | 1. User presses “my profile” button. 2. System shows user’s profile screen to the user.  3. User presses “profile edit” button. 4. System shows edit profile screen 5. User makes changes to the profile and presses “Save(Done)” button. 6.  System verifies and records changes to the user’s account.
-Extensions (error scenarios) | 6a. Information submitted in the profile is not valid.     6a.1. System shows a “Information is not valid” message to the user     6a.2. User backs out, or tries again
+Main Scenario | 1. User presses “my profile” button. <br /> 2. System shows user’s profile screen to the user. <br /> 3. User presses “profile edit” button. <br /> 4. System shows edit profile screen <br /> 5. User makes changes to the profile and presses “Save(Done)” button. <br /> 6.  System verifies and records changes to the user’s account.
+Extensions (error scenarios) | 6a. Information submitted in the profile is not valid. <br /> 6a.1. System shows a “Information is not valid” message to the user <br /> 6a.2. User backs out, or tries again.
 
 - Use Case 4
 
@@ -73,8 +71,8 @@ Goal | User wishes to like a post
 -- | --
 Actor | User
 Pre-condition | App is currently running, user at login screen
-Main Scenario | 1. User enters account and password 2. System verifies and logs user in. 3. System presents main screen. 4. User scrolls down and reads feed from following users. 5. User presses a post. 6. System shows post screen to user. 7. User presses “like” button. 8. System records ‘like’, and notifies it to the owner of the liked post.
-Extensions (error scenarios) | 2a. Account is not registered or password is incorrect    2a.1. System returns user to login screen.    2a.2. User backs out or tries again
+Main Scenario | 1. User enters account and password <br /> 2. System verifies and logs user in. <br /> 3. System presents main screen. <br /> 4. User scrolls down and reads feed from following users. <br /> 5. User presses a post. <br /> 6. System shows post screen to user. <br /> 7. User presses “like” button. <br /> 8. System records ‘like’, and notifies it to the owner of the liked post.
+Extensions (error scenarios) | 2a. Account is not registered or password is incorrect <br /> 2a.1. System returns user to login screen. <br /> 2a.2. User backs out or tries again
 
 ### Use Stories
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences."
