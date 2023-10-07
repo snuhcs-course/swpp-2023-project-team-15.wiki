@@ -1,4 +1,4 @@
-
+## System Design
 
 ### System Architecture
 
@@ -28,5 +28,12 @@ This database schema represents a system for managing user-generated content rel
 Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
 
 
+## Testing Plan
+
+This part will be progressed starting from iteration 3
+
+### Unit Testing & Integration Testing
+
+### Acceptance Testing
 
 
