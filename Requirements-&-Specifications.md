@@ -1,13 +1,13 @@
-## About our project
+# About our project
 
-### Project Abstract
+## Project Abstract
 
 As the dining culture advances, there is a growing demand for recording and sharing one's dining experiences and favorite restaurants. Our app, Food Record, is a restaurant review-dedicated social networking service (SNS) where users can easily share and record reviews of restaurants with photos and ratings. Liked reviews can be marked with a thumbs-up icon. Additionally, by analyzing the preferences in user reviews, the app provides personalized tags for each user, allowing them to discover tastes they may not have been aware of. In the personal profile tab, users can neatly organize and see the reviews they have left. In the main tab, a personalized recommendation feed based on user tags is provided, including those of users they follow. If more information beyond the feed is needed, in addition to the basic restaurant search function, users can easily search for others with similar tastes using user tags. In other words, they can follow users with similar preferences or those who upload high-quality reviews. Now, there's no need to agonize over choosing a restaurant; enjoy a personalized feed through our app and experience a more exciting dining culture!
 
-### Customer
+## Customer
 Our target involves everyone who wants to personalize their dining experience and find like-minded friends by sharing their food tastes.
 
-### Competitive Landscape
+## Competitive Landscape
 Our app can share reviews from reliable users, which we follow, and can easily upload food-specialized reviews based on our app’s template. Also, we will provide user tags to make users find similar users and refer to their reviews with ease. These characteristics personalizes users’ dining experiences.
 
 
@@ -36,9 +36,9 @@ Catch Table (including other food review applications) :
 - Reviews are generated based on locations, not users.
 - They do not have enough keywords or hashtags, which makes it harder to search for reviews, users, or restaurants that users want.
 
-## Functional Requirements
+# Functional Requirements
 
-### Use Cases
+## Use Cases
 
 - Use Case 1
 
@@ -76,7 +76,7 @@ Pre-condition | App is currently running, user at login screen
 Main Scenario | 1. User enters account and password <br /> 2. System verifies and logs user in. <br /> 3. System presents main screen. <br /> 4. User scrolls down and reads feed from following users. <br /> 5. User presses a post. <br /> 6. System shows post screen to user. <br /> 7. User presses “like” button. <br /> 8. System records ‘like’, and notifies it to the owner of the liked post.
 Extensions (error scenarios) | 2a. Account is not registered or password is incorrect <br /> 2a.1. System returns user to login screen. <br /> 2a.2. User backs out or tries again
 
-### Use Stories
+## Use Stories
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences."
     - **Scenario :** When a user enters a username or click a user tag in the search bar.
         - **Given:** The user is on the search screen.
@@ -107,14 +107,14 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
         - **When:** The user clicks the "Unfollow" button.
         - **Then:** The user should no longer follow the other user, and their updates should not appear in the follower's feed.
 
-## Non-functional requirements
+# Non-functional requirements
 
 WIP
 
 - Security: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
 
 
-## User Interface requirements
+# User Interface requirements
 
 <img width="1568" alt="UI_FigJam_Wireframe_v2" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/3448100a-82d3-4c3a-a4db-2c28af9c73ec">
 
