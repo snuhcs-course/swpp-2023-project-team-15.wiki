@@ -111,6 +111,14 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 WIP
 
+- Security: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
+
+
 ## User Interface requirements
 
-WIP
+<img width="1540" alt="UI FigJam" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/75eeaf90-c908-49a9-8b6b-aaa5a34ab2cd">
+
+Figma prototype: https://www.figma.com/proto/8zNLVGvZhxlhT5SNPVvrBg/Android_app?page-id=89%3A231&type=design&node-id=89-497&viewport=721%2C921%2C0.56&t=RCwoT79WxwRSVIC4-1&scaling=min-zoom&starting-point-node-id=89%3A497&mode=design
+
+
+
