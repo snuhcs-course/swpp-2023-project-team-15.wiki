@@ -1,4 +1,6 @@
-## System Architecture
+
+
+### System Architecture
 
 We will develop a 3-tier application comprising the presentation, application, and data tiers. 
 
@@ -10,7 +12,7 @@ For the data tier, we will use RDS with MySQL. Since users will upload images, A
 
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/ea09b114-4a7d-4990-85d6-bdafed847e33)
 
-## Class Diagrams and and Data Models
+### Class Diagrams and and Data Models
 
 ![소개원실 (1)](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/bfcb30ce-8eb5-417e-afd7-aefc3d9081ac)
 
@@ -18,7 +20,7 @@ The following diagram illustrates an Entity Relationship Diagram (ERD) outlining
 
 This database schema represents a system for managing user-generated content related to restaurant experiences. Users can create posts about restaurants, with each post linked to a specific user and restaurant. Users can also establish relationships by following or being followed by other users. Additionally, users can get user tags identified through preference analysis AI, and posts can include multiple photos. The schema also includes a mechanism for users to like posts, creating a many-to-many relationship between users and posts.
 
-## Implementation Details
+### Implementation Details
 
 
 <img width="1638" alt="스크린샷 2023-10-01 오후 4 34 54" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/0ad37a25-1518-437a-a764-874bd11a4d3a">
