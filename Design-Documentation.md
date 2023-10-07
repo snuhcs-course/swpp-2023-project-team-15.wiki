@@ -14,7 +14,7 @@ For the data tier, we will use RDS with MySQL. Since users will upload images, A
 
 ## Class Diagrams and and Data Models
 
-![소개원실 (1)](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/bfcb30ce-8eb5-417e-afd7-aefc3d9081ac)
+![data_model](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/1277a643-7442-4470-82c5-29f153babb1d)
 
 The following diagram illustrates an Entity Relationship Diagram (ERD) outlining the Django models for our service. Each box corresponds to an individual model and delineates its associated fields. The arrows signify the relationships between the models, capturing the intricate connections within our system.
 
@@ -32,8 +32,8 @@ This database schema represents a system for managing user-generated content rel
 
 ## Implementation Details
 
+<img width="1638" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/53060780-bccd-4611-afc1-0c36bc4cf064">
 
-<img width="1638" alt="스크린샷 2023-10-01 오후 4 34 54" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/0ad37a25-1518-437a-a764-874bd11a4d3a">
 
 Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
 
