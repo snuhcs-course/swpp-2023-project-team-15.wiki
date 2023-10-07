@@ -2,13 +2,13 @@
 
 We will develop a 3-tier application comprising the presentation, application, and data tiers. 
 
-In the presentation tier, an Android application will be crafted using Java. 
+In the presentation tier, an Android application will be crafted using Kotlin and Jetpack Compose. 
 
 The backend, representing the application tier, will be hosted on Amazon EC2. The typical User API will mainly utilize Django, and machine learning classification will be powered by the Huggingface library and Pytorch. 
 
 For the data tier, we will use RDS with MySQL. Since users will upload images, AWS S3 will also be integrated.
 
-![output-onlinepngtools (1)](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/8436a864-2022-4b93-9c26-e0be4f6c29d2)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/ea09b114-4a7d-4990-85d6-bdafed847e33)
 
 ## Class Diagrams and and Data Models
 
