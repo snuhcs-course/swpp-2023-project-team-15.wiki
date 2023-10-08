@@ -111,7 +111,7 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 - Security: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
 - Efficiency: Images will be uploaded directly to S3, bypassing the API server to improve upload speed and reduce server load.
-
+- Request Latency: 95% of requests made to the application server will have a response time of under 500 milliseconds, ensuring great user experience.
 
 # User Interface requirements
 
