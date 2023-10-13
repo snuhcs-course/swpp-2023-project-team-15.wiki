@@ -109,8 +109,8 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 # Non-functional requirements
 
-- Security: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
-- Efficiency: Images will be uploaded directly to S3, bypassing the API server to improve upload speed and reduce server load.
+- Secure Storage: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
+- Secure Connection: Client will connect to server with HTTPS connection, ensuring all data exchanged is encrypted and secure.
 - Request Latency: 95% of requests made to the application server will have a response time of under 500 milliseconds, ensuring great user experience.
 
 # User Interface requirements
