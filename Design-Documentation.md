@@ -43,13 +43,54 @@ Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8e
 
 # Testing Plan
 
-This part will be progressed starting from iteration 3
-
 ## Unit Testing & Integration Testing
 
-WIP
+* Unit Testing: Verify the correctness of each individual feature and module in isolation.
 
-## Acceptance Testing
+1. Review Posting Feature Unit Test  
+Input: Simulate user review input.  
+Action: Trigger the posting of a review.  
+Assertion: Verify that the data is accurately stored in the database.  
 
-WIP
+2. AI Tag Analysis Module Unit Test  
+Input: Provide a sample review text.  
+Action: Run the AI tag analysis.  
+Assertion: Confirm that the generated tags align with the content of the review.  
+
+* Integration Testing: Ensure seamless interaction between different features and modules.
+
+1. Customized Feed Update Integration Test  
+Action: Post a review and observe the update of the customized feed.  
+Assertion: Verify that the feed is correctly updated with the new review.  
+
+2. Follow Feature Integration Test  
+Action: Follow a user and check the feed.  
+Assertion: Confirm that posts from the followed user appear in the feed.  
+
+## Acceptance Testing  
+
+* Evaluate the app's performance and user experience.  
+
+1. Posted Review Visibility Test  
+Scenario: User posts a review.  
+Action: Check if the posted review appears in the customized feed.  
+Assertion: Confirm visibility of the review.  
+
+2. Followed User Post Visibility Test  
+Scenario: User follows another user.  
+Action: Check if the posts from the followed user are displayed in the feed.  
+Assertion: Confirm visibility of followed user's posts.    
+
+3. User Profile Display Test  
+Action: View a user's profile.  
+Assertion: Ensure that reviews and tags uploaded to the user's profile are correctly displayed.  
+
+4. Post Like Verification Test  
+Action: Like a post from another user.  
+Assertion: Verify that the like is accurately reflected on the post.  
+
+5. User Search with Tags Test  
+Action: Search for a user with relevant tags.  
+Assertion: Confirm that the search results include users matching the specified tags.  
+
 
