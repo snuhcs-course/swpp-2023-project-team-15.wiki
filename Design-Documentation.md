@@ -35,6 +35,57 @@ This database schema represents a system for managing user-generated content rel
 
 ## Implementation Details
 
+### Frontend Views
+
+#### Landing Page, Log-In Page, Sign Up Page
+
+<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
+
+<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
+
+<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
+
+* **Landing Page**
+  > - This is the landing page. It redirects to the login screen automatically after 1 second.
+
+* **Log-In Page**
+  > - On this page, you can log in by entering your username and password.
+  > - If the login information is incorrect, a toast message indicating login failure will appear.
+  > - If you don't have an account, you can navigate to the sign-up screen using the signup button.
+
+* **Sign Up Page**
+  > - This is the sign-up page. You can sign up by providing your email, username, and password.
+  > - The password visibility toggle button on the right enhances user convenience.
+  > - If the entered information is incorrect or doesn't meet the requirements, relevant toast messages will appear.
+  > - Upon successful registration, you will be automatically logged in and redirected to the home screen.
+
+
+
+#### Home Page, Review Upload Page, User Profile page
+<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b955da2a-9370-4773-b551-e7c805471e62">
+<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/30c16daa-5f01-4d96-b53e-47b7b4d1052b">
+<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e0839d95-dac5-4dbe-a7be-2d8289fe9793">
+
+* **Home Page**
+  > - This is the home page. It provides personalized recommendations of reviews from users with similar tastes.
+  > - Each review includes the author's profile, name, one-line introduction, food photos, rating, restaurant name, review description, like count, and like status.
+  > - Food photos can be scrolled horizontally, and all reviews can be scrolled vertically.
+  > - You can navigate to the search screen, upload screen, and your profile screen using the bottom navigation bar.
+
+* **Review Upload Page**
+  > - This is the review upload page. You can upload a review by adding photos from your gallery.
+  > - After adding photos, provide restaurant name, rating, review description, and click the upload button to submit the review.
+
+* **User Profile Page**
+  > - This is the user profile page. You can edit your profile and log out using the profile edit button.
+  > - Below the profile, there are follower and following information, and clicking on them shows related users.
+  > - Tags matching the user's preferences are displayed below.
+  > - Finally, you can scroll vertically to see reviews posted by the user.
+
+
+
+
+
 <img width="1638" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/53060780-bccd-4611-afc1-0c36bc4cf064">
 
 
