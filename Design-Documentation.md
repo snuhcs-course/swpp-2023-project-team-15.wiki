@@ -39,11 +39,11 @@ This database schema represents a system for managing user-generated content rel
 
 #### Landing Page, Log-In Page, Sign Up Page
 
-<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
 
-<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
 
-<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
 
 * **Landing Page**
   > - This is the landing page. It redirects to the login screen automatically after 1 second.
@@ -62,9 +62,9 @@ This database schema represents a system for managing user-generated content rel
 
 
 #### Home Page, Review Upload Page, User Profile page
-<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b955da2a-9370-4773-b551-e7c805471e62">
-<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/30c16daa-5f01-4d96-b53e-47b7b4d1052b">
-<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e0839d95-dac5-4dbe-a7be-2d8289fe9793">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b955da2a-9370-4773-b551-e7c805471e62">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/30c16daa-5f01-4d96-b53e-47b7b4d1052b">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e0839d95-dac5-4dbe-a7be-2d8289fe9793">
 
 * **Home Page**
   > - This is the home page. It provides personalized recommendations of reviews from users with similar tastes.
@@ -83,14 +83,219 @@ This database schema represents a system for managing user-generated content rel
   > - Finally, you can scroll vertically to see reviews posted by the user.
 
 
-
-
+### Backend API
 
 <img width="1638" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/53060780-bccd-4611-afc1-0c36bc4cf064">
 
 
 Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
 
+#### 1. POST User Login
+
+##### Endpoint: POST `/users/login`
+  
+**Request:**
+```typescript
+interface UserLoginRequest {
+  username: string;
+  password: string;
+}
+```
+**Response:**
+```typescript
+interface UserLoginResponse {
+  token: string;
+}
+```
+
+#### 2. POST User Register
+
+##### Endpoint: POST `/users/register`
+  
+**Request:**
+```typescript
+interface UserRegisterRequest {
+  email: string;
+  username: string;
+  password: string;
+}
+```
+**Response:**
+```typescript
+interface UserLoginResponse {
+  token: string;
+}
+```
+
+#### 3. GET Posts
+
+##### Endpoint: `GET /posts/`
+  
+**Request:**
+```typescript
+interface GetPostsRequest {
+  restaurant_name?: string; // Optional: Filter by restaurant name
+}
+```
+**Response:**
+```typescript
+interface Post {
+  id: number;
+  restaurant: {
+    id: number;
+    name: string;
+  };
+  photos: {
+    id: number;
+    photo_url: string;
+    post: number;
+  }[];
+  user: {
+    username: string;
+    id: number;
+    avatar_url: string;
+    description: string;
+  };
+  rating: string;
+  description: string;
+  created_at: string; // ISO 8601 format
+  is_liked: boolean;
+  like_count: number;
+}
+
+interface GetPostsResponse {
+  data: Post[];
+}
+```
+
+#### 4. GET User Profile
+
+##### Endpoint: `GET /users/me/`, `GET /users/user_pk/`
+  
+**Request:**
+```typescript
+interface GetUserProfileRequest {
+  // Empty request body
+}
+```
+**Response:**
+```typescript
+interface User {
+  id: number;
+  username: string;
+  email: string;
+  description: string;
+  avatar_url: string;
+  follower_count: number;
+  following_count: number;
+  posts: Post[];
+}
+
+interface GetUserProfileResponse {
+  data: User;
+}
+```
+##### Endpoint: GET `/users/filter`
+  
+**Request:**
+```typescript
+interface GetUserProfileRequest {
+  username: string; // Required: Username for filtering
+}
+```
+**Response:**
+```typescript
+interface User {
+  id: number;
+  username: string;
+  email: string;
+  description: string;
+  avatar_url: string;
+  follower_count: number;
+  following_count: number;
+  posts: Post[];
+}
+
+interface GetUserProfileResponse {
+  data: User;
+}
+```
+#### 5. POST Image Upload
+
+##### Endpoint: POST `/image/upload`
+  
+**Request:**
+```typescript
+interface ImageUploadRequest {
+  image: File; // The image file to upload
+}
+```
+**Response:**
+```typescript
+interface ImageUploadResponse {
+  image_url: string; // URL of the uploaded image
+}
+```
+
+#### 6. POST Create Post
+
+##### Endpoint: POST `/posts`
+  
+**Request:**
+```typescript
+interface CreatePostRequest {
+  restaurant_id: number;
+  photos: {
+    photo_url: string;
+  }[];
+  rating: string;
+  description: string;
+}
+```
+**Response:**
+```typescript
+interface CreatePostResponse {
+  id: number; // ID of the created post
+  restaurant: {
+    id: number;
+    name: string;
+  };
+  photos: {
+    id: number;
+    photo_url: string;
+    post: number;
+  }[];
+  user: {
+    username: string;
+    id: number;
+    avatar_url: string;
+    description: string;
+  };
+  rating: string;
+  description: string;
+  created_at: string; // ISO 8601 format
+  is_liked: boolean;
+  like_count: number;
+}
+```
+
+#### 7. PUT Toggle Like on Post
+
+##### Endpoint: PUT `/posts/{post_id}/likes`
+  
+**Request:**
+```typescript
+interface ToggleLikeRequest {
+  // Empty request body
+}
+```
+**Response:**
+```typescript
+interface ToggleLikeResponse {
+  is_liked: boolean; // Updated like status
+  like_count: number; // Updated like count
+}
+```
 
 # Testing Plan
 
