@@ -39,11 +39,11 @@ This database schema represents a system for managing user-generated content rel
 
 #### Landing Page, Log-In Page, Sign Up Page
 
-<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
+<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
 
-<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
+<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
 
-<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
+<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
 
 * **Landing Page**
   > - This is the landing page. It redirects to the login screen automatically after 1 second.
@@ -62,9 +62,9 @@ This database schema represents a system for managing user-generated content rel
 
 
 #### Home Page, Review Upload Page, User Profile page
-<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b955da2a-9370-4773-b551-e7c805471e62">
-<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/30c16daa-5f01-4d96-b53e-47b7b4d1052b">
-<img width="320" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e0839d95-dac5-4dbe-a7be-2d8289fe9793">
+<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b955da2a-9370-4773-b551-e7c805471e62">
+<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/30c16daa-5f01-4d96-b53e-47b7b4d1052b">
+<img width="300" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e0839d95-dac5-4dbe-a7be-2d8289fe9793">
 
 * **Home Page**
   > - This is the home page. It provides personalized recommendations of reviews from users with similar tastes.
