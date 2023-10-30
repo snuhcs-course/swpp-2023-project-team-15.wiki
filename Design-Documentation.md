@@ -10,7 +10,8 @@ The backend, representing the application tier, will be hosted on Amazon EC2. Th
 
 For the data tier, we will use RDS with MySQL. Since users will upload images, AWS S3 will also be integrated.
 
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/ea09b114-4a7d-4990-85d6-bdafed847e33)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/b5b5b9eb-84da-4760-a21b-d1b851f3c291)
+
 
 ## Class Diagrams and and Data Models
 
