@@ -295,10 +295,86 @@ interface CreatePostResponse {
   created_at: string; // ISO 8601 format
   is_liked: boolean;
   like_count: number;
+  tags: List<String>
 }
 ```
+#### 7. GET Search by Restaurant
+##### Endpoint: GET `/posts/`
+**Request:**
+```typescript
+interface searchByRestaurant {
+  restaurant_name: String
+}
+```
+**Response:**
+```typescript
+interface Response {
+  id: number; // ID of the created post
+  restaurant: {
+    id: number;
+    name: string;
+  };
+  photos: {
+    id: number;
+    photo_url: string;
+    post: number;
+  }[];
+  user: {
+    username: string;
+    id: number;
+    avatar_url: string;
+    description: string;
+  };
+  rating: string;
+  description: string;
+  created_at: string; // ISO 8601 format
+  is_liked: boolean;
+  like_count: number;
+  tags: List<String>
+}
+```
+#### 8. GET Search by username or tags
+##### Endpoint: GET `users/filter`
+**Request:**
+```typescript
+interface ToggleLikeRequest {
+  username: String or tags: String
 
-#### 7. PUT Toggle Like on Post
+}
+```
+**Response:**
+```typescript
+interface Response {
+  id: Int,
+  username: String,
+  description: String,
+  avatar_url: String,
+  tags: List<String>,
+}
+```
+#### 9. GET Search by restaurant for Upload Screen
+##### Endpoint: GET `posts/restaurant-search`
+**Request:**
+```typescript
+interface getSearchRest {
+  query: String
+  x: String
+  y: String
+}
+```
+**Response:**
+```typescript
+interface Response {
+  rest: {
+  id : Int,
+  place_name : String,
+  road_address_name : String,
+  category_name : String,
+  x : String,
+  y : String,};
+}
+```
+#### 10. PUT Toggle Like on Post
 
 ##### Endpoint: PUT `/posts/{post_id}/likes`
   
