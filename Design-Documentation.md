@@ -62,10 +62,14 @@ This database schema represents a system for managing user-generated content rel
 
 
 
-#### Home Page, Review Upload Page, User Profile page
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b955da2a-9370-4773-b551-e7c805471e62">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/30c16daa-5f01-4d96-b53e-47b7b4d1052b">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e0839d95-dac5-4dbe-a7be-2d8289fe9793">
+
+#### Home Page, User Profile page
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/2fb60109-9550-4173-a136-1ba616be053e">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/aca28272-e72b-4a01-aebd-b5dcd405af02">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/5e3af32c-e3a1-426a-bf09-1db3153da358">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/ba27486f-e70d-4db4-bb12-c627bd0f92c9">
+
+
 
 * **Home Page**
   > - This is the home page. It provides personalized recommendations of reviews from users with similar tastes.
@@ -73,21 +77,35 @@ This database schema represents a system for managing user-generated content rel
   > - Food photos can be scrolled horizontally, and all reviews can be scrolled vertically.
   > - You can navigate to the search screen, upload screen, and your profile screen using the bottom navigation bar.
 
-* **Review Upload Page**
-  > - This is the review upload page. You can upload a review by adding photos from your gallery.
-  > - After adding photos, provide restaurant name, rating, review description, and click the upload button to submit the review.
 
 * **User Profile Page**
   > - This is the user profile page. You can edit your profile and log out using the profile edit button.
   > - Below the profile, there are follower and following information, and clicking on them shows related users.
-  > - Tags matching the user's preferences are displayed below.
+  > - Personalized tags for each users are displayed below. If the user clicks the update button besides tags, tags personalized for him will be updated.
   > - Finally, you can scroll vertically to see reviews posted by the user.
 
+#### Search Page
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/34ddd2f3-9db8-48df-82a7-cc6dc6258716">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/801d1df3-1651-499a-a5fb-79f55b8ddb0e">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/0c6b9f7f-ba97-4163-9761-87a04841d612">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/d5e55268-5673-4e63-a9f0-482aecd37007">
+
+* **Search Page**
+  > - This is the search page. You can search username with @, user's personalized tags with # and restaurant with nothing. 
+
+#### Review Upload Page
+
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/402b2c3e-2500-49b7-a4c8-a59e7cdb56bf">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/5bae01c4-d2d9-48a9-8e7d-f9e75ff05d7b">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/8557f263-1ed9-4d7f-9344-298962dfc9ca">
+
+* **Review Upload Page**
+  > - This is the review upload page. You can upload a review by adding photos from your gallery.
+  > - After adding photos, search restaurant name, gives rating, review description, and click the upload button to submit the review.
 
 ### Backend API
 
-<img width="1638" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/53060780-bccd-4611-afc1-0c36bc4cf064">
-
+<img width="761" alt="Screenshot 2023-11-05 at 10 18 15 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/d292829f-2648-4722-be2b-78684262c366">
 
 Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
 
