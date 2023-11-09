@@ -82,16 +82,17 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
         - **Given:** The user is on the search screen.
         - **When:** The user enters a username or click a user tag.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
-2. As a user, I want to receive personalized tags for my profile based on my previous reviews, so my profile accurately represents my food tastes.
-    - **Scenario :** When a user submits multiple reviews with specific food preferences.
-        - **Given:** The user has submitted reviews with specific food preferences.
-        - **When:** The system analyzes the reviews.
-        - **Then:** The system should generate personalized tags for the user's profile based on the food preferences identified in their reviews.
-3. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, menu items, photos, ratings, and detailed feedback, so I can share my dining experiences with others.
+2. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, menu items, photos, ratings, and detailed feedback, so I can share my dining experiences with others.
     - **Scenario :** When a user submits a restaurant review with all required details.
         - **Given:** The user is on the review submission screen.
         - **When:** The user provides the restaurant's name, menu items, photos, ratings, and detailed feedback.
         - **Then:** The review should be posted successfully.
+
+3. As a user, I want to receive personalized tags for my profile based on my previous reviews, so my profile accurately represents my food tastes.
+    - **Scenario :** When a user submits multiple reviews with specific food preferences.
+        - **Given:** The user has submitted reviews with specific food preferences.
+        - **When:** The user clicks on "refresh" button on his/her profile.
+        - **Then:** The system should generate personalized tags for the user's profile based on the food preferences identified in their reviews.
 4. As a user, I want to record my dining history so that I can revisit and go down my memory lane.
     - **Scenario 1:** When a user wants to access their recorded dining history.
         - **Given:** The user is on their profile.
