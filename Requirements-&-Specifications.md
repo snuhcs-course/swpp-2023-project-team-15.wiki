@@ -76,28 +76,32 @@ Pre-condition | App is currently running, user at login screen
 Main Scenario | 1. User enters account and password <br /> 2. System verifies and logs user in. <br /> 3. System presents main screen. <br /> 4. User scrolls down and reads feed from following users. <br /> 5. User presses a post. <br /> 6. System shows post screen to user. <br /> 7. User presses “like” button. <br /> 8. System records ‘like’, and notifies it to the owner of the liked post.
 Extensions (error scenarios) | 2a. Account is not registered or password is incorrect <br /> 2a.1. System returns user to login screen. <br /> 2a.2. User backs out or tries again
 
-## Use Stories
-1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences."
+## User Stories
+1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences.
     - **Scenario :** When a user enters a username or click a user tag in the search bar.
         - **Given:** The user is on the search screen.
         - **When:** The user enters a username or click a user tag.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
-2. As a user, I want to receive personalized tags for my profile based on my previous reviews, so my profile accurately represents my food tastes."
+2. As a user, I want to receive personalized tags for my profile based on my previous reviews, so my profile accurately represents my food tastes.
     - **Scenario :** When a user submits multiple reviews with specific food preferences.
         - **Given:** The user has submitted reviews with specific food preferences.
         - **When:** The system analyzes the reviews.
         - **Then:** The system should generate personalized tags for the user's profile based on the food preferences identified in their reviews.
-3. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, menu items, photos, ratings, and detailed feedback, so I can share my dining experiences with others."
+3. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, menu items, photos, ratings, and detailed feedback, so I can share my dining experiences with others.
     - **Scenario :** When a user submits a restaurant review with all required details.
         - **Given:** The user is on the review submission screen.
         - **When:** The user provides the restaurant's name, menu items, photos, ratings, and detailed feedback.
         - **Then:** The review should be posted successfully.
-4. As a user, I want to record my dining history so that I can revisit and go down my memory lane."
-    - **Scenario :** When a user wants to access their recorded dining history.
+4. As a user, I want to record my dining history so that I can revisit and go down my memory lane.
+    - **Scenario 1:** When a user wants to access their recorded dining history.
         - **Given:** The user is on their profile.
         - **When:** The user navigates to their own profile.
-        - **Then:** The user should be able to view and search their recorded dining experiences.
-5. As a user, I want to be able to follow and unfollow other users, so I can keep up with their reviews and recommendations or tailor my feed to my preferences."
+        - **Then:** The user should be able to view their recorded dining experiences.
+    - **Scenario 2:** When a user wants to access others' dining history he/she liked.
+        - **Given:** The user is on their profile.
+        - **When:** The user navigates to their own profile.
+        - **Then:** The user should be able to view others' dining review which he/she liked.
+5. As a user, I want to be able to follow and unfollow other users, so I can keep up with their reviews and recommendations or tailor my feed to my preferences.
     - **Scenario 1:** When a user follows another user.
         - **Given:** The user is viewing another user's profile.
         - **When:** The user clicks the "Follow" button.
