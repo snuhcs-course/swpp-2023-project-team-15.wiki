@@ -93,7 +93,7 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
         - **Given:** The user has submitted reviews with specific food preferences.
         - **When:** The user clicks on "refresh" button on his/her profile.
         - **Then:** The system should generate personalized tags for the user's profile based on the food preferences identified in their reviews.
-4. As a user, I want to record my dining history so that I can revisit and go down my memory lane.
+4. As a user, I want to record my dining history and others' dining history that I liked, so that I can revisit and go down my memory lane.
     - **Scenario 1:** When a user wants to access their recorded dining history.
         - **Given:** The user is on their profile.
         - **When:** The user navigates to their own profile.
