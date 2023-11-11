@@ -82,35 +82,32 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
         - **Given:** The user is on the search screen.
         - **When:** The user enters a username or click a user tag.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
-2. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, menu items, photos, ratings, and detailed feedback, so I can share my dining experiences with others.
-    - **Scenario :** When a user submits a restaurant review with all required details.
-        - **Given:** The user is on the review submission screen.
-        - **When:** The user provides the restaurant's name, menu items, photos, ratings, and detailed feedback.
+2. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and detailed feedback, so I can share my dining experiences with others.
+    - **Scenario :** When a user uploads a restaurant review with all required details.
+        - **Given:** The user is on the review upload screen.
+        - **When:** The user provides the restaurant's name, photos, ratings, and detailed feedback.
         - **Then:** The review should be posted successfully.
 
 3. As a user, I want to receive personalized tags for my profile based on my previous reviews, so my profile accurately represents my food tastes.
-    - **Scenario :** When a user submits multiple reviews with specific food preferences.
-        - **Given:** The user has submitted reviews with specific food preferences.
-        - **When:** The user clicks on "refresh" button on his/her profile.
-        - **Then:** The system should generate personalized tags for the user's profile based on the food preferences identified in their reviews.
+    - **Scenario :** When a user uploads multiple reviews with specific tastes.
+        - **Given:** The user has uploaded reviews with specific food preferences.
+        - **When:** The user clicks on the "tag refresh" button on his/her profile.
+        - **Then:** The system should generate personalized tags for the user's profile based on the tastes identified in their reviews.
 4. As a user, I want to record my dining history and others' dining history that I liked, so that I can revisit and go down my memory lane.
     - **Scenario 1:** When a user wants to access their recorded dining history.
         - **Given:** The user is on their profile.
         - **When:** The user navigates to their own profile.
-        - **Then:** The user should be able to view their recorded dining experiences.
+        - **Then:** The user should be able to view their archived dining experiences.
     - **Scenario 2:** When a user wants to access others' dining history he/she liked.
         - **Given:** The user is on their profile.
         - **When:** The user navigates to their own profile.
         - **Then:** The user should be able to view others' dining review which he/she liked.
 5. As a user, I want to be able to follow and unfollow other users, so I can keep up with their reviews and recommendations or tailor my feed to my preferences.
-    - **Scenario 1:** When a user follows another user.
-        - **Given:** The user is viewing another user's profile.
+    - **Scenario 1:** When a user follows other user.
+        - **Given:** The user is viewing other user's profile.
         - **When:** The user clicks the "Follow" button.
         - **Then:** The user should start following the other user, and their updates should appear in the follower's feed.
-    - **Scenario 2:** When a user unfollows another user.
-        - **Given:** The user is viewing a user they are following.
-        - **When:** The user clicks the "Unfollow" button.
-        - **Then:** The user should no longer follow the other user, and their updates should not appear in the follower's feed.
+    
 
 # Non-functional requirements
 
