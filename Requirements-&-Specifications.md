@@ -77,36 +77,35 @@ Main Scenario | 1. User enters account and password <br /> 2. System verifies an
 Extensions (error scenarios) | 2a. Account is not registered or password is incorrect <br /> 2a.1. System returns user to login screen. <br /> 2a.2. User backs out or tries again
 
 ## User Stories
-1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences.
-    - **Scenario :** A user enters a username, or a user tag and clicks the according button under the search bar.
+1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food tastes with me.
+    - **Scenario :** A user enters a username or a user tag and clicks the according button under the search bar.
         - **Given:** The user is on the search screen.
         - **When:** The user enters a username or a user tag and then clicks the according button.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
 2. As a user, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and comments, so I can share my dining experiences with others.
-    - **Scenario :** A user uploads a restaurant review with all required details.
-        - **Given:** The user is on the review upload screen.
-        - **When:** The user provides the restaurant's name, photos, ratings, and comments.
+    - **Scenario :** A user uploads a review with all required details.
+        - **Given:** The user is on the upload screen.
+        - **When:** The user provides the restaurant's name, photos, ratings, and comments (photos are optional).
         - **Then:** The review should be uploaded successfully.
-
-3. As a user, I want to receive personalized tags for my profile that reflect my food tastes based on my previous reviews, so my profile appropriately represents my food tastes.
-    - **Scenario :** A user uploads multiple reviews with various tastes.
+3. As a user, I want to receive personalized tags at my profile based on my previous reviews, so my profile appropriately represents my food tastes.
+    - **Scenario :** A user uploads one or more reviews and checks if tags are updated.
         - **Given:** The user has uploaded reviews with specific tastes.
         - **When:** The user clicks on the  “태그 갱신" button on his/her profile.
-        - **Then:** The system should  analyze the user’s reviews and generate personalized tags for the user's profile that best describe their tastes.
-4. As a user, I want to record my dining history and view those of others' that I liked, so that I can revisit and go down my memory lane.
-    - **Scenario 1:** A user wants to access their recorded dining history.
-        - **Given:** The user is on their profile.
-        - **When:** The user scrolls down his/her profile screen.
-        - **Then:** The user should be able to view a list of their past dining experiences.
-    - **Scenario 2:** When a user wants to access others' dining history that he/she liked.
-        - **Given:** The user is on their profile.
-        - **When:** The user navigates to the 'liked' page and scrolls down the screen. 
-        - **Then:** The user should be able to view others' dining reviews which he/she liked previously.
-5. As a user, I want to be able to follow and unfollow other users, so I can keep up with their reviews and recommendations or tailor my feed to my preferences.
-    - **Scenario :** A user follows other user and checks if the changes are reflected in their feed.
-        - **Given:** The user is viewing other user's profile.
+        - **Then:** The system should analyze the user’s reviews and generate personalized tags for the user's profile that best describe his/her tastes.
+4. As a user, I want to record my dining history by reviews and view those of others' that I liked, so that I can revisit and go down my memory lane.
+    - **Scenario 1:** A user wants to access their past reviews.
+        - **Given:** The user is on his/her profile screen.
+        - **When:** The user scrolls down his/her profile screen's feed (for default, 'MY' tab is clicked).
+        - **Then:** The user should be able to view the list of past reviews which contain his/her past dining experiences.
+    - **Scenario 2:** When a user wants to access others' reviews that he/she liked.
+        - **Given:** The user is on his/her profile screen.
+        - **When:** The user clicks the 'LIKED' tab and scrolls down the feed. 
+        - **Then:** The user should be able to view others' reviews which he/she liked previously.
+5. As a user, I want to follow other users that has similar tastes with me, so I can keep up with their reviews at home feed.
+    - **Scenario :** A user follows other user and checks if the changes are reflected.
+        - **Given:** The user is viewing profile of other user whom he/she did not follow yet.
         - **When:** The user clicks the “팔로우하기” button.
-        - **Then:** The user should start following the other user, and see their updates in his/her feed.
+        - **Then:** The user should start following the other user on his/her profile and see his/her posts at home feed.
     
 
 # Non-functional requirements
