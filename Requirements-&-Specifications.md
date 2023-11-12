@@ -80,33 +80,33 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences.
     - **Scenario :** A user enters a username, tag, or restaurant name and clicks the according button under the search bar.
         - **Given:** The user is on the search screen.
-        - **When:** The user enters a username or click a user tag.
+        - **When:** The user enters a username or a user tag and then clicks the according button.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
-2. As a food enthusiast, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and detailed feedback, so I can share my dining experiences with others.
+2. As a user, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and comments, so I can share my dining experiences with others.
     - **Scenario :** A user uploads a restaurant review with all required details.
         - **Given:** The user is on the review upload screen.
         - **When:** The user provides the restaurant's name, photos, ratings, and comments.
         - **Then:** The review should be uploaded successfully.
 
-3. As a user, I want to receive personalized tags for my profile based on my previous reviews, so my profile accurately represents my food tastes.
-    - **Scenario :** A user uploads multiple reviews with specific tastes.
-        - **Given:** The user has uploaded reviews with specific food preferences.
-        - **When:** The user clicks on the "tag refresh" button on his/her profile.
-        - **Then:** The system should generate personalized tags for the user's profile based on the tastes identified in their reviews.
-4. As a user, I want to record my dining history and others' dining history that I liked, so that I can revisit and go down my memory lane.
+3. As a user, I want to receive personalized tags for my profile that reflect my food tastes based on my previous reviews, so my profile appropriately represents my food tastes.
+    - **Scenario :** A user uploads multiple reviews with various tastes.
+        - **Given:** The user has uploaded reviews with specific tastes.
+        - **When:** The user clicks on the  “태그 갱신" button on his/her profile.
+        - **Then:** The system should  analyze the user’s reviews and generate personalized tags for the user's profile that best describe their tastes.
+4. As a user, I want to record my dining history and view those of others' that I liked, so that I can revisit and go down my memory lane.
     - **Scenario 1:** A user wants to access their recorded dining history.
         - **Given:** The user is on their profile.
-        - **When:** The user scrolls down the screen.
-        - **Then:** The user should be able to view their archived dining experiences.
-    - **Scenario 2:** When a user wants to access others' dining history he/she liked.
+        - **When:** The user scrolls down his/her profile screen.
+        - **Then:** The user should be able to view a list of their past dining experiences.
+    - **Scenario 2:** When a user wants to access others' dining history that he/she liked.
         - **Given:** The user is on their profile.
         - **When:** The user navigates to the 'liked' page and scrolls down the screen. 
-        - **Then:** The user should be able to view others' dining review which he/she liked.
+        - **Then:** The user should be able to view others' dining reviews which he/she liked previously.
 5. As a user, I want to be able to follow and unfollow other users, so I can keep up with their reviews and recommendations or tailor my feed to my preferences.
     - **Scenario :** A user follows other user and checks if the changes are reflected in their feed.
         - **Given:** The user is viewing other user's profile.
-        - **When:** The user clicks the "Follow" button.
-        - **Then:** The user should start following the other user, and their updates should appear in the follower's feed.
+        - **When:** The user clicks the “팔로우하기” button.
+        - **Then:** The user should start following the other user, and see their updates in his/her feed.
     
 
 # Non-functional requirements
