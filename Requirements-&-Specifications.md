@@ -78,9 +78,9 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 ## User Stories
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food tastes with me.
-    - **Scenario :** A user enters a username or a user tag and clicks the according button under the search bar.
+    - **Scenario :** A user searches for other users by their usernames or user tags.
         - **Given:** The user is on the search screen.
-        - **When:** The user enters a username or a user tag and then clicks the according button.
+        - **When:** The user clicks a tab under the search bar to select search mode, enters a username or user tag at the search textfield, then clicks the search button.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
 2. As a user, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and comments, so I can share my dining experiences with others.
     - **Scenario :** A user uploads a review with all required details.
@@ -89,8 +89,8 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
         - **Then:** The review should be uploaded successfully.
 3. As a user, I want to receive personalized tags at my profile based on my previous reviews, so my profile appropriately represents my food tastes.
     - **Scenario :** A user uploads one or more reviews and checks if tags are updated.
-        - **Given:** The user has uploaded reviews with specific tastes.
-        - **When:** The user clicks on the  “태그 갱신" button on his/her profile.
+        - **Given:** The user has uploaded reviews with particular tastes.
+        - **When:** The user clicks the  “태그 갱신" button on his/her profile.
         - **Then:** The system should analyze the user’s reviews and generate personalized tags for the user's profile that best describe his/her tastes.
 4. As a user, I want to record my dining history by reviews and view those of others' that I liked, so that I can revisit and go down my memory lane.
     - **Scenario 1:** A user wants to access their past reviews.
