@@ -78,7 +78,7 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 ## User Stories
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food preferences.
-    - **Scenario :** A user enters a username, tag, or restaurant name and clicks the according button under the search bar.
+    - **Scenario :** A user enters a username, or a user tag and clicks the according button under the search bar.
         - **Given:** The user is on the search screen.
         - **When:** The user enters a username or a user tag and then clicks the according button.
         - **Then:** The app should display relevant user profiles matching the entered username or user tag.
