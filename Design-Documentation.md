@@ -421,41 +421,31 @@ interface TagRefreshResponse {
 }
 ```
 
-#### 12. GET recommended posts
+#### 12. POST user follow
 
-##### Endpoint: GET `/posts/recommend/`
+##### Endpoint: POST `/users/{user_id}/recommend/`
   
 **Request:**
 ```typescript
-interface getRecommendPostRequest {
+interface toggleFollowRequest {
   // Empty request body
 }
 ```
 **Response:**
 ```typescript
-interface getRecommendPostResponse {
-  user_tags: List<String>; 
-  removed: List<String>
-  added: List<String>
+interface toggleFollowResponse {
+  following:boolean
 }
 ```
+
+
 
 
 # Testing Plan
 
 ## Unit Testing & Integration Testing
 
-* Unit Testing: Verify the correctness of each individual feature and module in isolation.
-
-1. Review Posting Feature Unit Test  
-Input: Simulate user review input.  
-Action: Trigger the posting of a review.  
-Assertion: Verify that the data is accurately stored in the database.  
-
-2. AI Tag Analysis Module Unit Test  
-Input: Provide a sample review text.  
-Action: Run the AI tag analysis.  
-Assertion: Confirm that the generated tags align with the content of the review.  
+* Unit Testing: Unit testing for any additional functions to be added 
 
 * Integration Testing: Ensure seamless interaction between different features and modules.
 
@@ -465,7 +455,11 @@ Assertion: Verify that the feed is correctly updated with the new review.
 
 2. Follow Feature Integration Test  
 Action: Follow a user and check the feed.  
-Assertion: Confirm that posts from the followed user appear in the feed.  
+Assertion: Confirm that posts from the followed user appear in the feed. 
+
+3. Navigation bar Integration Test
+Action: Press buttons in the navigation bar
+Assertion:Confirm that the appropriate screen is navigated to. 
 
 ## Acceptance Testing  
 
