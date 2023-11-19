@@ -72,7 +72,9 @@ This database schema represents a system for managing user-generated content rel
 
 
 * **Home Page**
-  > - This is the home page. It provides personalized recommendations of reviews from users with similar tastes.
+  > - This is the home page. It provides two types of reviews (feed) for the user.
+  > - The first type is a personalized recommendations of reviews from users with similar tastes(tags).
+  > - The second type is reviews from other users the current user follows.
   > - Each review includes the author's profile, name, one-line introduction, food photos, rating, restaurant name, review description, like count, and like status.
   > - Food photos can be scrolled horizontally, and all reviews can be scrolled vertically.
   > - You can navigate to the search screen, upload screen, and your profile screen using the bottom navigation bar.
@@ -80,8 +82,8 @@ This database schema represents a system for managing user-generated content rel
 
 * **User Profile Page**
   > - This is the user profile page. You can edit your profile and log out using the profile edit button.
-  > - Below the profile, there are follower and following information, and clicking on them shows related users.
-  > - Personalized tags for each users are displayed below. If the user clicks the update button besides tags, tags personalized for him will be updated.
+  > - Aside the profile, there are follower and following information, and clicking on them shows related users. Also, there is the "프로필 편집" button which will navigate you to the edit profile page.
+  > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, tags personalized for him will be updated.
   > - Finally, you can scroll vertically to see reviews posted by the user.
 
 #### Search Page
@@ -101,7 +103,7 @@ This database schema represents a system for managing user-generated content rel
 
 * **Review Upload Page**
   > - This is the review upload page. You can upload a review by adding photos from your gallery.
-  > - After adding photos, search restaurant name, gives rating, review description, and click the upload button to submit the review.
+  > - After adding photos, search restaurant name, give ratings, review description, and then click the upload button to submit the review.
 
 ### Backend API
 
