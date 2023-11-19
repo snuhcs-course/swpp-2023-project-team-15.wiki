@@ -63,10 +63,13 @@ This database schema represents a system for managing user-generated content rel
 
 
 
+
+
+
 #### Home Page, User Profile page
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/2fb60109-9550-4173-a136-1ba616be053e">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/aca28272-e72b-4a01-aebd-b5dcd405af02">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/5e3af32c-e3a1-426a-bf09-1db3153da358">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/a63f6d9e-2285-4f65-b5c6-65d4bc49c8bc">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/6309bb46-8300-46cd-935d-137d0d382c6a">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/eded8652-73bb-4a6f-8324-4a1abbcd3d39">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/ba27486f-e70d-4db4-bb12-c627bd0f92c9">
 
 
@@ -85,12 +88,15 @@ This database schema represents a system for managing user-generated content rel
   > - Aside the profile, there are follower and following information, and clicking on them shows related users. Also, there is the "프로필 편집" button which will navigate you to the edit profile page.
   > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, tags personalized for him will be updated.
   > - Finally, you can scroll vertically to see reviews posted by the user.
+ 
+
+
 
 #### Search Page
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/34ddd2f3-9db8-48df-82a7-cc6dc6258716">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/801d1df3-1651-499a-a5fb-79f55b8ddb0e">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/0c6b9f7f-ba97-4163-9761-87a04841d612">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/d5e55268-5673-4e63-a9f0-482aecd37007">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d9b0797c-50ba-44b9-9f46-bd2cee94c4b7">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/9304c685-1a52-4092-8588-09cfc535ca1c">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f07d963f-f719-4542-b62d-dfa86eedd5d9">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f5073b7d-de26-4c99-9acc-91bdaa17372d">
 
 * **Search Page**
   > - This is the search page. You can choose a category you want to search (out of "유저", "태그", "식당") by pressing a button under the search bar.
