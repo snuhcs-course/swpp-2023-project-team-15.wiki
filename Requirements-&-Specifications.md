@@ -122,4 +122,4 @@ Figma prototype: https://www.figma.com/proto/8zNLVGvZhxlhT5SNPVvrBg/Android_app?
 
 ## Updates
 
-updated user stories on 2023/11/12
+- updated user stories on 2023/11/12
