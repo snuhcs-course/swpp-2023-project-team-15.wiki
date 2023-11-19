@@ -451,4 +451,6 @@ Assertion: Confirm that the search results include users matching the specified 
  * Updated Design Documentation ( 30 Oct 2023 )
  * Added Search page, updated Upload, Profile ( 5 Nov 2023 )
  * Updated Backend API ( 5 Nov 2023 )
+ * Updated Search screen, Home screen, Profile Screen (19 Nov 2023)
+ * Updated Backend API (19 Nov 2023)
 
