@@ -6,7 +6,7 @@ We will develop a 3-tier application comprising the presentation, application, a
 
 In the presentation tier, an Android application will be crafted using Kotlin and Jetpack Compose. 
 
-The backend, representing the application tier, will be hosted on Amazon EC2. The typical User API will mainly utilize Django, and machine learning classification will be powered by the Huggingface library and Pytorch. 
+The backend, representing the application tier, will be hosted on Amazon EC2. The typical User API will mainly utilize Django, and machine learning classification will be powered by the Huggingface library and Pytorch. We will also utilize Kakao API as an external API for searching restaurants and crawling data for post classification
 
 For the data tier, we will use RDS with MySQL. Since users will upload images, AWS S3 will also be integrated.
 
