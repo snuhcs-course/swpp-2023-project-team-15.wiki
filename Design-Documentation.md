@@ -10,7 +10,8 @@ The backend, representing the application tier, will be hosted on Amazon EC2. Th
 
 For the data tier, we will use RDS with MySQL. Since users will upload images, AWS S3 will also be integrated.
 
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/b5b5b9eb-84da-4760-a21b-d1b851f3c291)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d2762abf-d709-49e5-8e94-2aee93d9bd43)
+
 
 
 ## Class Diagrams and and Data Models
@@ -105,7 +106,8 @@ This database schema represents a system for managing user-generated content rel
 
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/402b2c3e-2500-49b7-a4c8-a59e7cdb56bf">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/5bae01c4-d2d9-48a9-8e7d-f9e75ff05d7b">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/8557f263-1ed9-4d7f-9344-298962dfc9ca">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/2d691c75-aa87-441f-9aa4-b3f0de4f2d35">
+
 
 * **Review Upload Page**
   > - This is the review upload page. You can upload a review by adding photos from your gallery.
@@ -113,7 +115,8 @@ This database schema represents a system for managing user-generated content rel
 
 ### Backend API
 
-<img width="761" alt="Screenshot 2023-11-05 at 10 18 15 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/d292829f-2648-4722-be2b-78684262c366">
+
+<img width="761" alt="Screenshot 2023-11-05 at 10 18 15 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/5e528297-df60-4b62-a2a9-f401dca2e18e">
 
 Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
 
@@ -399,6 +402,25 @@ interface ToggleLikeResponse {
   like_count: number; // Updated like count
 }
 ```
+#### 11. POST Users Tag refresh
+
+##### Endpoint: PUT `/posts/{post_id}/likes`
+  
+**Request:**
+```typescript
+interface TagRefreshRequest {
+  // Empty request body
+}
+```
+**Response:**
+```typescript
+interface TagRefreshResponse {
+  user_tags: boolean; // Updated like status
+  like_count: number; // Updated like count
+}
+```
+
+
 
 # Testing Plan
 
