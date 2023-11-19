@@ -404,7 +404,7 @@ interface ToggleLikeResponse {
 ```
 #### 11. POST Users Tag refresh
 
-##### Endpoint: PUT `/posts/{post_id}/likes`
+##### Endpoint: PUT `/users/refresh-tags/`
   
 **Request:**
 ```typescript
@@ -415,11 +415,30 @@ interface TagRefreshRequest {
 **Response:**
 ```typescript
 interface TagRefreshResponse {
-  user_tags: boolean; // Updated like status
-  like_count: number; // Updated like count
+  user_tags: List<String>; 
+  removed: List<String>
+  added: List<String>
 }
 ```
 
+#### 12. GET recommended posts
+
+##### Endpoint: GET `/posts/recommend/`
+  
+**Request:**
+```typescript
+interface getRecommendPostRequest {
+  // Empty request body
+}
+```
+**Response:**
+```typescript
+interface getRecommendPostResponse {
+  user_tags: List<String>; 
+  removed: List<String>
+  added: List<String>
+}
+```
 
 
 # Testing Plan
