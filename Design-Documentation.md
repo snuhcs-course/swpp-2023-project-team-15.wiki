@@ -93,7 +93,7 @@ This database schema represents a system for managing user-generated content rel
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/d5e55268-5673-4e63-a9f0-482aecd37007">
 
 * **Search Page**
-  > - This is the search page. You can search username with @, user's personalized tags with # and restaurant with nothing. 
+  > - This is the search page. You can choose a category you want to search (out of "유저", "태그", "식당") by pressing a button under the search bar.
 
 #### Review Upload Page
 
