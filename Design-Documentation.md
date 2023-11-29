@@ -31,6 +31,13 @@ This database schema represents a system for managing user-generated content rel
 ### Backend Class Diagram
 ![BackEnd Class Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/d767a7ef-27b5-480d-b040-5cc9fea5cd2f)
 
+The backend class diagram consists of mainly three parts, which are `posts`, `tags`, `users`. These parts represents three internal apps of Django, each consisting several relevant model classes.
+
+- App `posts` contains `Post`, `PostPhotos`, `Restaurant` models.
+- App `tags` contains `Tag` models.
+- App `users` contains `User`, `Follow` models.
+
+These models are connected with each other through foreign key relationships. For example, `Post` model has a foreign key to `Restaurant` model, and `PostPhotos` model has a foreign key to `Post` model. These relations are represented as arrows in the diagram.
 
 ## Implementation Details
 
@@ -485,7 +492,7 @@ Action: Search for a user with relevant tags.
 Assertion: Confirm that the search results include users matching the specified tags.  
 
 ## Revision
- * Update Data Model ( 29 Nov 2023 )
+ * Update Data Model, Backend Class Diagrams ( 29 Nov 2023 )
  * Testing Plan revised, Added Frontend Views : Landing, Log-In, Sign Up, Home, Upload, Profile, Update Backend API ( 21 Oct 2023 )
  * Updated Design Documentation ( 30 Oct 2023 )
  * Added Search page, updated Upload, Profile ( 5 Nov 2023 )
