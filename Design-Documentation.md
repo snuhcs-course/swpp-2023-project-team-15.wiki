@@ -12,13 +12,11 @@ For the data tier, we will use RDS with MySQL. Since users will upload images, A
 
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d2762abf-d709-49e5-8e94-2aee93d9bd43)
 
-
-
 ## Class Diagrams and and Data Models
 
 ### Data Model
 
-![data_model](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/1277a643-7442-4470-82c5-29f153babb1d)
+![data_model](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/e0fc37c4-8987-4173-970d-58f429d37b12)
 
 The following diagram illustrates an Entity Relationship Diagram (ERD) outlining the Django models for our service. Each box corresponds to an individual model and delineates its associated fields. The arrows signify the relationships between the models, capturing the intricate connections within our system.
 
