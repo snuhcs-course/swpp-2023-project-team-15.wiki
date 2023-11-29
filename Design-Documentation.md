@@ -27,6 +27,12 @@ This database schema represents a system for managing user-generated content rel
 
 ![FrontEnd Class Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/b1e98234-607d-4ef3-adbc-fcabc19b3abe)
 
+The frontend class diagram consists of mainly three kind of classes. 
+- Activities: There are two activities in our app, which are `StartActivity` and `AppMainActivity`. `StartActivity` is the first screen that users see when they open the app. It is responsible for showing the splash screen and redirecting to the login screen. `AppMainActivity` is the main screen of the app. It is responsible for showing the bottom navigation bar and switching between different screens.
+- View Models: There are two view models in our app, which are `AppMainViewModel` and `StartViewModel`, each corresponding to the activity of the same name. These view models are responsible for handling the business logic of the corresponding activity.
+- Repository: There is one single `ApiRepository` class in our app. This class is responsible for handling all the API calls to the backend server.
+- Composables: There are various composables responsible for rendering different screens,and are marked with `@Composable` in our class diagram. These composables are used in the corresponding activity's layout.
+
 
 ### Backend Class Diagram
 ![BackEnd Class Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/d767a7ef-27b5-480d-b040-5cc9fea5cd2f)
@@ -492,7 +498,7 @@ Action: Search for a user with relevant tags.
 Assertion: Confirm that the search results include users matching the specified tags.  
 
 ## Revision
- * Update Data Model, Backend Class Diagrams ( 29 Nov 2023 )
+ * Update Data Model, Backend Class Diagrams, Fronend Class Diagrams ( 29 Nov 2023 )
  * Testing Plan revised, Added Frontend Views : Landing, Log-In, Sign Up, Home, Upload, Profile, Update Backend API ( 21 Oct 2023 )
  * Updated Design Documentation ( 30 Oct 2023 )
  * Added Search page, updated Upload, Profile ( 5 Nov 2023 )
