@@ -24,8 +24,8 @@ This database schema represents a system for managing user-generated content rel
 
 
 ### Frontend Class Diagram
-<img width="1001" alt="Frontend_class diagram" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/32c57efc-6156-4417-8a28-57987bafa530">
 
+![FrontEnd Class Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/19504579/b1e98234-607d-4ef3-adbc-fcabc19b3abe)
 
 
 ### Backend Class Diagram
