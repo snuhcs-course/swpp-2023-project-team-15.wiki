@@ -116,7 +116,8 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 # User Interface requirements
 
-<img width="1568" alt="UI_FigJam_Wireframe_v2" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/106653382/3448100a-82d3-4c3a-a4db-2c28af9c73ec">
+
+<img width="3991" alt="EatAndTell_Wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/608543e9-baed-4b01-aac8-0ec54af39d4b">
 
 Figma prototype: https://www.figma.com/proto/8zNLVGvZhxlhT5SNPVvrBg/Android_app?page-id=89%3A231&type=design&node-id=89-497&viewport=836%2C549%2C0.47&t=KpKUYV9efdzoGRqC-1&scaling=min-zoom&starting-point-node-id=89%3A497&mode=design
 
