@@ -112,7 +112,6 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 - Secure Storage: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
 - Secure Connection: Client will connect to server with HTTPS connection, ensuring all data exchanged is encrypted and secure.
-- Request Latency: 95% of requests made to the application server will have a response time of under 500 milliseconds, ensuring great user experience.
 
 # User Interface requirements
 
@@ -123,4 +122,5 @@ Figma prototype: https://www.figma.com/proto/8zNLVGvZhxlhT5SNPVvrBg/Android_app?
 
 ## Updates
 
-- updated user stories on 2023/11/12
+ * Updated user stories ( Nov 12, 2023 )
+ * Updated Non-functional requirements, User Interface requirements ( Dec 3, 2023 )

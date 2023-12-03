@@ -52,9 +52,7 @@ These models are connected with each other through foreign key relationships. Fo
 #### Landing Page, Log-In Page, Sign Up Page
 
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
-
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
-
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
 
 * **Landing Page**
@@ -125,34 +123,29 @@ These models are connected with each other through foreign key relationships. Fo
 
 ### Backend API
 
+#### Users API
 
-<img width="761" alt="Screenshot 2023-11-05 at 10 18 15 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/5e528297-df60-4b62-a2a9-f401dca2e18e">
-
-Notion Link: https://empty-seagull-0e2.notion.site/d36e1405f45c4ada983e2fce8bf8eede?v=76461792b3b040929ac0ac378ad5afdb&pvs=4
-
-#### 1. POST User Login
 
 ##### Endpoint: POST `/users/login`
-  
-**Request:**
+
+- Login a user and get a token
+- Request:
 ```typescript
 interface UserLoginRequest {
   username: string;
   password: string;
 }
 ```
-**Response:**
+- Response:
 ```typescript
 interface UserLoginResponse {
   token: string;
 }
 ```
 
-#### 2. POST User Register
-
 ##### Endpoint: POST `/users/register`
-  
-**Request:**
+- Register a new user
+- Request:
 ```typescript
 interface UserRegisterRequest {
   email: string;
@@ -160,24 +153,108 @@ interface UserRegisterRequest {
   password: string;
 }
 ```
-**Response:**
+- Response:
 ```typescript
 interface UserLoginResponse {
   token: string;
 }
 ```
 
-#### 3. GET Posts
-
-##### Endpoint: `GET /posts/`
-  
-**Request:**
+##### Endpoints: GET `/users/me/`, GET `/users/{user_pk}/`
+- Get user profile (own profile or other user's profile)
+- Request:
 ```typescript
-interface GetPostsRequest {
-  restaurant_name?: string; // Optional: Filter by restaurant name
+interface GetUserProfileRequest {
+  // Empty request body
 }
 ```
-**Response:**
+- Response:
+```typescript
+interface User {
+  id: number;
+  username: string;
+  email: string;
+  description: string;
+  avatar_url: string;
+  follower_count: number;
+  following_count: number;
+  posts: Post[];
+}
+
+interface GetUserProfileResponse {
+  data: User;
+}
+```
+##### Endpoint: PATCH `/users/edit/`
+- Edit user profile
+- Request:
+```typescript
+interface EditUserProfileRequest {
+  description?: string; // Optional: New description
+  avatar_url?: string; // Optional: New avatar URL
+}
+```
+- Response:
+```typescript
+interface EditUserProfileResponse {
+  id: number;
+  username: string;
+  email: string;
+  description: string;
+  avatar_url: string;
+  follower_count: number;
+  following_count: number;
+  posts: Post[];
+}
+```
+
+##### Endpoint: POST `/users/{id}/follow/`
+- Follow a user
+- Request:
+```typescript
+interface FollowUserRequest {
+  // Empty request body
+}
+```
+- Response:
+```typescript
+interface FollowUserResponse {
+  following: boolean; // Updated following status
+}
+```
+
+
+##### Endpoint: GET `/users/{id}/followers/`, `/users/{id}/followings/`
+- Get followers/followings of a user
+- Request:
+```typescript
+interface GetUserFollowersRequest {
+  // Empty request body
+}
+```
+- Response:
+```typescript
+interface User {
+  id: number;
+  username: string;
+  email: string;
+  description: string;
+  avatar_url: string;
+  follower_count: number;
+  following_count: number;
+  posts: Post[];
+}
+```
+
+##### Endpoint: GET `/users/me/liked-posts/`
+- Get liked posts of a user
+- Request:
+```typescript
+interface GetUserLikedPostsRequest {
+  // Empty request body
+}
+```
+- Response:
 ```typescript
 interface Post {
   id: number;
@@ -202,48 +279,72 @@ interface Post {
   is_liked: boolean;
   like_count: number;
 }
-
-interface GetPostsResponse {
-  data: Post[];
-}
 ```
 
-#### 4. GET User Profile
-
-##### Endpoint: `GET /users/me/`, `GET /users/user_pk/`
-  
-**Request:**
+##### Endpoint: GET `/users/posts/{id}/`
+- Get posts of a user
+- Request:
 ```typescript
-interface GetUserProfileRequest {
+interface GetUserPostsRequest {
   // Empty request body
 }
 ```
-**Response:**
+- Response:
 ```typescript
-interface User {
+interface Post {
   id: number;
-  username: string;
-  email: string;
+  restaurant: {
+    id: number;
+    name: string;
+  };
+  photos: {
+    id: number;
+    photo_url: string;
+    post: number;
+  }[];
+  user: {
+    username: string;
+    id: number;
+    avatar_url: string;
+    description: string;
+  };
+  rating: string;
   description: string;
-  avatar_url: string;
-  follower_count: number;
-  following_count: number;
-  posts: Post[];
-}
-
-interface GetUserProfileResponse {
-  data: User;
+  created_at: string; // ISO 8601 format
+  is_liked: boolean;
+  like_count: number;
 }
 ```
+
+##### Endpoint: POST `/users/refresh-tags/`
+
+- Refresh user tags
+
+- Request:
+```typescript
+interface TagRefreshRequest {
+  // Empty request body
+}
+```
+- Response:
+```typescript
+interface TagRefreshResponse {
+  user_tags: List<String>; 
+  removed: List<String>
+  added: List<String>
+}
+```
+
+
 ##### Endpoint: GET `/users/filter`
-  
-**Request:**
+- Search users by username or tags
+- Request:
 ```typescript
 interface GetUserProfileRequest {
   username: string; // Required: Username for filtering
 }
 ```
-**Response:**
+- Response:
 ```typescript
 interface User {
   id: number;
@@ -260,28 +361,49 @@ interface GetUserProfileResponse {
   data: User;
 }
 ```
-#### 5. POST Image Upload
 
-##### Endpoint: POST `/image/upload`
-  
-**Request:**
+
+#### Posts API
+
+##### Endpoint: GET `/posts/`
+- Get posts
+- Request:
 ```typescript
-interface ImageUploadRequest {
-  image: File; // The image file to upload
+interface searchByRestaurant {
+  restaurant_name: String
 }
 ```
-**Response:**
+- Response:
 ```typescript
-interface ImageUploadResponse {
-  image_url: string; // URL of the uploaded image
+interface Response {
+  id: number; // ID of the created post
+  restaurant: {
+    id: number;
+    name: string;
+  };
+  photos: {
+    id: number;
+    photo_url: string;
+    post: number;
+  }[];
+  user: {
+    username: string;
+    id: number;
+    avatar_url: string;
+    description: string;
+  };
+  rating: string;
+  description: string;
+  created_at: string; // ISO 8601 format
+  is_liked: boolean;
+  like_count: number;
+  tags: List<String>
 }
 ```
-
-#### 6. POST Create Post
 
 ##### Endpoint: POST `/posts`
-  
-**Request:**
+- Create a post
+- Request:
 ```typescript
 interface CreatePostRequest {
   restaurant_id: number;
@@ -292,7 +414,7 @@ interface CreatePostRequest {
   description: string;
 }
 ```
-**Response:**
+- Response:
 ```typescript
 interface CreatePostResponse {
   id: number; // ID of the created post
@@ -319,18 +441,24 @@ interface CreatePostResponse {
   tags: List<String>
 }
 ```
-#### 7. GET Search by Restaurant
-##### Endpoint: GET `/posts/`
-**Request:**
+
+##### Endpoint: DELETE `/posts/{id}/`
+- Delete a post
+- Request/Response: Both empty
+
+##### Endpoint: GET `/posts/following/`, `/posts/recommend/`
+- Get posts of users that the current user follows (/posts/following/)
+- Or get recommended posts for the current user (/posts/recommend/)
+- Request:
 ```typescript
-interface searchByRestaurant {
-  restaurant_name: String
+interface GetFollowingPostsRequest {
+  // Empty request body
 }
 ```
-**Response:**
+- Response:
 ```typescript
-interface Response {
-  id: number; // ID of the created post
+interface Post {
+  id: number;
   restaurant: {
     id: number;
     name: string;
@@ -351,31 +479,12 @@ interface Response {
   created_at: string; // ISO 8601 format
   is_liked: boolean;
   like_count: number;
-  tags: List<String>
 }
 ```
-#### 8. GET Search by username or tags
-##### Endpoint: GET `users/filter`
-**Request:**
-```typescript
-interface ToggleLikeRequest {
-  username: String or tags: String
 
-}
-```
-**Response:**
-```typescript
-interface Response {
-  id: Int,
-  username: String,
-  description: String,
-  avatar_url: String,
-  tags: List<String>,
-}
-```
-#### 9. GET Search by restaurant for Upload Screen
-##### Endpoint: GET `posts/restaurant-search`
-**Request:**
+##### Endpoint: GET `/posts/restaurant-search`
+- Search restaurants by name in the process of creating a post
+- Request:
 ```typescript
 interface getSearchRest {
   query: String
@@ -383,7 +492,7 @@ interface getSearchRest {
   y: String
 }
 ```
-**Response:**
+- Response:
 ```typescript
 interface Response {
   rest: {
@@ -395,107 +504,89 @@ interface Response {
   y : String,};
 }
 ```
-#### 10. PUT Toggle Like on Post
 
 ##### Endpoint: PUT `/posts/{post_id}/likes`
-  
-**Request:**
+- Request:
 ```typescript
 interface ToggleLikeRequest {
   // Empty request body
 }
 ```
-**Response:**
+- Response:
 ```typescript
 interface ToggleLikeResponse {
   is_liked: boolean; // Updated like status
   like_count: number; // Updated like count
 }
 ```
-#### 11. POST Users Tag refresh
 
-##### Endpoint: PUT `/users/refresh-tags/`
-  
-**Request:**
+
+#### Image API
+
+##### Endpoint: POST `/image/upload`
+- Upload an image to S3 and get the image URL
+- Request:
 ```typescript
-interface TagRefreshRequest {
+interface ImageUploadRequest {
+  image: File; // The image file to upload
+}
+```
+- Response:
+```typescript
+interface ImageUploadResponse {
+  image_url: string; // URL of the uploaded image
+}
+```
+
+
+
+#### Tags API
+
+##### Endpoint: GET `/tags/top-tags/`
+- Get top tags of current posts over all users (used in search screen)
+- Request:
+```typescript
+interface GetTopTagsRequest {
   // Empty request body
 }
 ```
-**Response:**
+- Response:
 ```typescript
-interface TagRefreshResponse {
-  user_tags: List<String>; 
-  removed: List<String>
-  added: List<String>
+interface GetTopTagsResponse {
+  tags: TopTag[]; // List of top tags
+}
+
+interface TopTag {
+  ko_label: string; // Korean label of the tag
+  en_label: string; // English label of the tag
+  type: string; // Type of the tag
 }
 ```
-
-#### 12. POST user follow
-
-##### Endpoint: POST `/users/{user_id}/recommend/`
-  
-**Request:**
-```typescript
-interface toggleFollowRequest {
-  // Empty request body
-}
-```
-**Response:**
-```typescript
-interface toggleFollowResponse {
-  following:boolean
-}
-```
-
-
-
 
 # Testing Plan
 
 ## Unit Testing & Integration Testing
 
-* Unit Testing: Unit testing for any additional functions to be added 
+### Android App
 
-* Integration Testing: Ensure seamless interaction between different features and modules.
+For android app, we are using JUnit 4 for unit testing and integration testing. Additionally, we are using mockk for mocking objects and coroutines for asynchronous testing. 
 
-1. Customized Feed Update Integration Test  
-Action: Post a review and observe the update of the customized feed.  
-Assertion: Verify that the feed is correctly updated with the new review.  
+We plan to have more than 70% of code coverage over ViewModel codes with unit testing. We are focusing on testing the business logic of the app, which is mainly implemented in the ViewModel. We will also test the integration between the ViewModel and the Repository, which is responsible for making API calls to the backend server.
 
-2. Follow Feature Integration Test  
-Action: Follow a user and check the feed.  
-Assertion: Confirm that posts from the followed user appear in the feed. 
+### Django App
 
-3. Navigation bar Integration Test
-Action: Press buttons in the navigation bar
-Assertion:Confirm that the appropriate screen is navigated to. 
+For Django app, we are using unittest library and django testing library for API testing. We plan to have more than 80% of code coverage over important code, excluding migration files. We are excluding migration files because they are automatically generated by Django and are not part of our codebase.
+
 
 ## Acceptance Testing  
 
-* Evaluate the app's performance and user experience.  
+We plan to test 5 user stroies for User Acceptance Testing. This stories are also listed in Requirements & Specifications.
 
-1. Posted Review Visibility Test  
-Scenario: User posts a review.  
-Action: Check if the posted review appears in the customized feed.  
-Assertion: Confirm visibility of the review.  
-
-2. Followed User Post Visibility Test  
-Scenario: User follows another user.  
-Action: Check if the posts from the followed user are displayed in the feed.  
-Assertion: Confirm visibility of followed user's posts.    
-
-3. User Profile Display Test  
-Action: View a user's profile.  
-Assertion: Ensure that reviews and tags uploaded to the user's profile are correctly displayed.  
-
-4. Post Like Verification Test  
-Action: Like a post from another user.  
-Assertion: Verify that the like is accurately reflected on the post.  
-
-5. User Search with Tags Test  
-Action: Search for a user with relevant tags.  
-Assertion: Confirm that the search results include users matching the specified tags.  
+1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food tastes with me.
+2. As a user, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and comments, so I can share my dining experiences with others.
+3. As a user, I want to receive personalized tags at my profile based on my previous reviews, so my profile appropriately represents my food tastes.
+4. As a user, I want to record my dining history by reviews and view those of others' that I liked, so that I can revisit and go down my memory lane.
+5. As a user, I want to follow other users that has similar tastes with me, so I can keep up with their reviews at home feed.
 
 ## Revision
  * Testing Plan revised, Added Frontend Views : Landing, Log-In, Sign Up, Home, Upload, Profile, Update Backend API ( 21 Oct 2023 )
@@ -505,3 +596,4 @@ Assertion: Confirm that the search results include users matching the specified 
  * Updated Search screen, Home screen, Profile Screen (19 Nov 2023)
  * Updated Backend API (19 Nov 2023)
  * Update Data Model, Backend Class Diagrams, Fronend Class Diagrams ( 29 Nov 2023 )
+ * Update Testing Plan, Backend API ( 3 Dec 2023 )
