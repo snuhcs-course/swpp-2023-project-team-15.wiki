@@ -51,10 +51,11 @@ These models are connected with each other through foreign key relationships. Fo
 
 #### Landing Page, Log-In Page, Sign Up Page
 
+<div style="display: flex">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
-
+</div>
 * **Landing Page**
   > - This is the landing page. It redirects to the login screen automatically after 1 second.
 
@@ -76,11 +77,12 @@ These models are connected with each other through foreign key relationships. Fo
 
 
 #### Home Page, User Profile page
+<div style="display: flex">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/a63f6d9e-2285-4f65-b5c6-65d4bc49c8bc">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/6309bb46-8300-46cd-935d-137d0d382c6a">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/eded8652-73bb-4a6f-8324-4a1abbcd3d39">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/ba27486f-e70d-4db4-bb12-c627bd0f92c9">
-
+</div>
 
 
 * **Home Page**
@@ -102,19 +104,23 @@ These models are connected with each other through foreign key relationships. Fo
 
 
 #### Search Page
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d9b0797c-50ba-44b9-9f46-bd2cee94c4b7">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/9304c685-1a52-4092-8588-09cfc535ca1c">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f07d963f-f719-4542-b62d-dfa86eedd5d9">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f5073b7d-de26-4c99-9acc-91bdaa17372d">
+<div style="display: flex">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d9b0797c-50ba-44b9-9f46-bd2cee94c4b7">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/9304c685-1a52-4092-8588-09cfc535ca1c">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f07d963f-f719-4542-b62d-dfa86eedd5d9">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f5073b7d-de26-4c99-9acc-91bdaa17372d">
+</div>
 
 * **Search Page**
   > - This is the search page. You can choose a category you want to search (out of "유저", "태그", "식당") by pressing a button under the search bar.
 
 #### Review Upload Page
 
+<div style="display: flex">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/402b2c3e-2500-49b7-a4c8-a59e7cdb56bf">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/5bae01c4-d2d9-48a9-8e7d-f9e75ff05d7b">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/2d691c75-aa87-441f-9aa4-b3f0de4f2d35">
+</div>
 
 
 * **Review Upload Page**
