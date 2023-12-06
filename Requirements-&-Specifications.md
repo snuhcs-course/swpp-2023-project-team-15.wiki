@@ -12,7 +12,7 @@ Our app can share reviews from reliable users, which we follow, and can easily u
 
 
 
-Service | Naver Map/Google Map | SNS | Catch Table (Food review apps) | Food record
+Service | Naver Map/Google Map | SNS | Catch Table (Food review apps) | EatAndTell
 -- | -- | -- | -- | --
 can easily search for reliable and similar users | X | O | X | O
 purposed on uploading reviews | O | X | O | O
