@@ -85,9 +85,12 @@ These models are connected with each other through foreign key relationships. Fo
 
 * **Splash Screen**
 
-  > - This screen appears exclusively for first-time users, introducing them to the app's features.
+  > - This screen appears exclusively for first-time users (newly signed up), introducing them the app's features.
   > - The app uses AI to analyze users' reviews and preferences, creating personalized tags for tailored recommendations.
 
+
+
+After logging in to the app, you can navigate to the home page, search page, upload page, and your profile page using the bottom navigation bar.
 
 
 
@@ -102,14 +105,11 @@ These models are connected with each other through foreign key relationships. Fo
 
 * **Home Page**
 
-  > - This is the home page. It provides two types of reviews (feed) for the user.
+  > - This is the home page. It provides two types of feed for the user.
   > - The first type is a personalized recommendations of reviews from users with similar tastes(tags).
-  > - The second type is reviews from other users the current user follows.
-  > - Each review includes the author's profile, name, one-line introduction, food photos, rating, restaurant name, review description, like count, and like status.
-  > - Food photos can be scrolled horizontally, and all reviews can be scrolled vertically.
-  > - You can navigate to the search screen, upload screen, and your profile screen using the bottom navigation bar.
-
-
+  > - The second type consists of reviews from other users the current user follows.
+  > - Each review includes the uploader's profile, name, one-line introduction, photos, rating, restaurant name, review description, like count, and like status of loginned user.
+  > - Photos of each reviews can be scrolled horizontally, and all reviews can be scrolled vertically. You can see larger image pop-up by clicking on each photo 
 
 
 #### User Profile page
@@ -127,12 +127,15 @@ These models are connected with each other through foreign key relationships. Fo
 
 * **User Profile Page**
 
-  > - This is the user profile page. You can edit your profile and log out using the profile edit button.
-  > - Aside the profile, there are follower and following information, and clicking on them shows related users. Also, there is the "프로필 편집" button which will navigate you to the edit profile page.
-  > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, tags personalized for him will be updated.
+  > - This is the user profile page. It provides 1) profile information and 2) two types of feed for the user.
+  > - Aside the profile, there are follower and following information, and clicking on them shows list of followers and followings respectively. Also, there is "프로필 편집" button that triggers navigation to the edit profile page.
+  > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, personalized tags based on the user's reviews will be updated.
   > - Finally, you can scroll vertically to see reviews posted by the user.
- 
 
+
+
+* **Edit Profile Page**
+  > - In the edit profile page, you can either edit your profile image and one-line description, or log-out.
 
 
 #### Search Page
@@ -147,7 +150,12 @@ These models are connected with each other through foreign key relationships. Fo
 
 * **Search Page**
 
-  > - This is the search page. You can choose a category you want to search (out of "유저", "태그", "식당") by pressing a button under the search bar.
+  > - This is the search page. You can choose a category you want to search (out of "유저", "태그", "식당") by pressing a button under the search bar. Every search can be done on value change of search text, pressing Enter, or clicking the search icon.
+  > - "유저" mode searches users by user id. All users containing the search text are shown.
+  > - "태그" mode searches users by user tags. Unlike user id, tag must be exact match.
+  > - "식당" mode searches posts by restaurant names. All posts about restaurants containing the search text are shown.
+
+
 
 #### Review Upload Page
 
@@ -162,7 +170,10 @@ These models are connected with each other through foreign key relationships. Fo
 * **Review Upload Page**
 
   > - This is the review upload page. You can upload a review by adding photos from your gallery.
-  > - After adding photos, search restaurant name, give ratings, review description, and then click the upload button to submit the review.
+  > - By clicking the "식당 검색" button, you can search for the restaurant you want to review and select it.
+  > - After adding ratings and review description, you can upload the review by clicking the "리뷰 작성" button at the bottom. Photos are optional.
+
+
 
 ### Backend API
 
