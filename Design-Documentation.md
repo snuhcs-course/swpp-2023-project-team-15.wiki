@@ -117,6 +117,9 @@ After logging in to the app, you can navigate to the home page, search page, upl
   > - The second type consists of reviews from other users the current user follows.
   > - Each review includes the uploader's profile, name, one-line introduction, photos, rating, restaurant name, review description, like count, and like status of loginned user.
   > - Photos of each reviews can be scrolled horizontally, and all reviews can be scrolled vertically. You can see larger image pop-up by clicking on each photo 
+  > - You can navigate to search page, upload page, and your profile page using the bottom navigation bar.
+
+
 
 
 #### User Profile page, Edit Profile page
@@ -138,6 +141,7 @@ After logging in to the app, you can navigate to the home page, search page, upl
   > - Aside the profile, there are follower and following information, and clicking on them shows list of followers and followings respectively. Also, there is "프로필 편집" button that triggers navigation to the edit profile page.
   > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, personalized tags based on the user's reviews will be updated.
   > - Finally, you can scroll vertically to see reviews posted by the user.
+  > - You can navigate to search page, upload page, and home page using the bottom navigation bar.
 
 
 
@@ -164,7 +168,7 @@ After logging in to the app, you can navigate to the home page, search page, upl
   > - "유저" mode searches users by user id. All users containing the search text are shown.
   > - "태그" mode searches users by user tags. Unlike user id, tag must be exact match.
   > - "식당" mode searches posts by restaurant names. All posts about restaurants containing the search text are shown.
-
+  > - You can navigate to home page, upload page, and your profile page using the bottom navigation bar.
 
 
 
@@ -660,5 +664,7 @@ We plan to test 5 user stories for User Acceptance Testing. This stories are als
  * Updated Backend API ( 5 Nov 2023 )
  * Updated Search screen, Home screen, Profile Screen (19 Nov 2023)
  * Updated Backend API (19 Nov 2023)
- * Update Data Model, Backend Class Diagrams, Fronend Class Diagrams ( 29 Nov 2023 )
- * Update Testing Plan, Backend API ( 3 Dec 2023 )
+ * Updated Data Model, Backend Class Diagrams, Fronend Class Diagrams ( 29 Nov 2023 )
+ * Updated Testing Plan, Backend API ( 3 Dec 2023 )
+ * Updated Frotend View (Images and detailed descriptions) ( 7 Dec 2023 )
+
