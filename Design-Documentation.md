@@ -586,7 +586,7 @@ For Django app, we are using unittest library and django testing library for API
 
 ## Acceptance Testing  
 
-We plan to test 5 user stroies for User Acceptance Testing. This stories are also listed in Requirements & Specifications.
+We plan to test 5 user stories for User Acceptance Testing. This stories are also listed in Requirements & Specifications.
 
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food tastes with me.
 2. As a user, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and comments, so I can share my dining experiences with others.
