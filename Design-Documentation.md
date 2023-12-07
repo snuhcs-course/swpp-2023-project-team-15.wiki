@@ -56,6 +56,7 @@ These models are connected with each other through foreign key relationships. Fo
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b730b351-c8c3-4ef2-94a5-7a9f25eb1066">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/ee1a18e8-f0f0-4382-9e8d-9a271fcefb4e">
 </div>
+
 * **Landing Page**
   > - This is the landing page. It redirects to the login screen automatically after 1 second.
 
