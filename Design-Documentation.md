@@ -12,7 +12,7 @@ For the data tier, we will use RDS with MySQL. Since users will upload images, A
 
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d2762abf-d709-49e5-8e94-2aee93d9bd43)
 
-## Class Diagrams and Data Models
+## Class Diagrams and and Data Models
 
 ### Data Model
 
@@ -52,9 +52,9 @@ These models are connected with each other through foreign key relationships. Fo
 #### Landing Page, Log-In Page, Sign Up Page
 
 <div style="display: flex">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b6735ef8-42f2-4b4a-8211-ec32f0e0af53">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/354514bd-5a9e-478b-99c2-d175e49ecb7a">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7e79c25c-feaa-4fb5-9e91-620f29e523dc">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/ca7f16c1-7f54-477b-8a4c-6f06693e19d3">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b730b351-c8c3-4ef2-94a5-7a9f25eb1066">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/ee1a18e8-f0f0-4382-9e8d-9a271fcefb4e">
 </div>
 * **Landing Page**
   > - This is the landing page. It redirects to the login screen automatically after 1 second.
@@ -70,22 +70,37 @@ These models are connected with each other through foreign key relationships. Fo
   > - If the entered information is incorrect or doesn't meet the requirements, relevant toast messages will appear.
   > - Upon successful registration, you will be automatically logged in and redirected to the home screen.
 
+#### Splash Screen
 
-
-
-
-
-
-#### Home Page, User Profile page
 <div style="display: flex">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/a63f6d9e-2285-4f65-b5c6-65d4bc49c8bc">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/6309bb46-8300-46cd-935d-137d0d382c6a">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/eded8652-73bb-4a6f-8324-4a1abbcd3d39">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/ba27486f-e70d-4db4-bb12-c627bd0f92c9">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/1bc551a8-c9bb-4a5a-a8e6-c22456013582">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/1262084d-01d0-441c-940b-61a1be11cae5">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/55ac3a7a-d937-400b-b21b-a5629e172e92">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/f2c33ed8-a422-4c66-bf3a-8faadc754bbb">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/fdf33f6e-fb17-4982-b3b4-c0a8b0bdc6ab">
+
 </div>
 
 
+* **Splash Screen**
+
+  > - This screen appears exclusively for first-time users, introducing them to the app's features.
+  > - The app uses AI to analyze users' reviews and preferences, creating personalized tags for tailored recommendations.
+
+
+
+
+#### Home Page
+
+<div style="display: flex">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/96be8c26-9ca6-4b63-9bce-9c26b96a645f">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/26f8de9a-62d5-46d3-b147-6be3e31bdb3f">
+</div>
+
+
+
 * **Home Page**
+
   > - This is the home page. It provides two types of reviews (feed) for the user.
   > - The first type is a personalized recommendations of reviews from users with similar tastes(tags).
   > - The second type is reviews from other users the current user follows.
@@ -94,7 +109,23 @@ These models are connected with each other through foreign key relationships. Fo
   > - You can navigate to the search screen, upload screen, and your profile screen using the bottom navigation bar.
 
 
+
+
+#### User Profile page
+
+<div style="display: flex">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/cb94c65e-d558-4b05-a5e8-b7c1c8b0d61f">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/9ff34aad-785d-468c-9574-d4a598dfe9a6">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/9476cdf7-ff51-4020-9a26-e2eecfa29dfa">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/6e899637-d734-4b58-83dd-e47697197ada">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/9476cdf7-ff51-4020-9a26-e2eecfa29dfa">
+</div>
+
+
+
+
 * **User Profile Page**
+
   > - This is the user profile page. You can edit your profile and log out using the profile edit button.
   > - Aside the profile, there are follower and following information, and clicking on them shows related users. Also, there is the "프로필 편집" button which will navigate you to the edit profile page.
   > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, tags personalized for him will be updated.
@@ -104,26 +135,31 @@ These models are connected with each other through foreign key relationships. Fo
 
 
 #### Search Page
+
 <div style="display: flex">
-  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d9b0797c-50ba-44b9-9f46-bd2cee94c4b7">
-  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/9304c685-1a52-4092-8588-09cfc535ca1c">
-  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f07d963f-f719-4542-b62d-dfa86eedd5d9">
-  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/f5073b7d-de26-4c99-9acc-91bdaa17372d">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/ec016d9e-461d-4f3e-a63c-f5b12dec638f">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/63f893f3-f8cf-42b2-9326-995052b475cb">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/68dfbd38-e775-44f0-8f59-4a865a223a74">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/02b2ea90-494d-4b60-baf7-c0c6ca3bdf6a">
+  <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/b01a3b55-4e29-46d0-9f7e-b332eadceaeb">
 </div>
 
 * **Search Page**
+
   > - This is the search page. You can choose a category you want to search (out of "유저", "태그", "식당") by pressing a button under the search bar.
 
 #### Review Upload Page
 
 <div style="display: flex">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/402b2c3e-2500-49b7-a4c8-a59e7cdb56bf">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/5bae01c4-d2d9-48a9-8e7d-f9e75ff05d7b">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/2d691c75-aa87-441f-9aa4-b3f0de4f2d35">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/220f6013-153f-4f17-b8c8-858288153915">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/f7cdaaea-7ca6-49e3-ad1c-73c5e2a3a0b5">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/7a172cd2-af70-41f6-b942-8f09c36059bf">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/bac5ab92-42e6-421d-a095-0f8f0caf4815">
 </div>
 
 
 * **Review Upload Page**
+
   > - This is the review upload page. You can upload a review by adding photos from your gallery.
   > - After adding photos, search restaurant name, give ratings, review description, and then click the upload button to submit the review.
 
@@ -586,7 +622,7 @@ For Django app, we are using unittest library and django testing library for API
 
 ## Acceptance Testing  
 
-We plan to test 5 user stories for User Acceptance Testing. This stories are also listed in Requirements & Specifications.
+We plan to test 5 user stroies for User Acceptance Testing. This stories are also listed in Requirements & Specifications.
 
 1. As a user, I want to search for other users by their usernames or user tags, so I can connect with people who share similar food tastes with me.
 2. As a user, I want to write and post reviews for restaurants, including details like the restaurant's name, photos, ratings, and comments, so I can share my dining experiences with others.
