@@ -12,7 +12,7 @@ For the data tier, we will use RDS with MySQL. Since users will upload images, A
 
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144795013/d2762abf-d709-49e5-8e94-2aee93d9bd43)
 
-## Class Diagrams and and Data Models
+## Class Diagrams and Data Models
 
 ### Data Model
 
