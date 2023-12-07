@@ -71,7 +71,11 @@ These models are connected with each other through foreign key relationships. Fo
   > - If the entered information is incorrect or doesn't meet the requirements, relevant toast messages will appear.
   > - Upon successful registration, you will be automatically logged in and redirected to the home screen.
 
+
+
+
 #### Splash Screen
+
 
 <div style="display: flex">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/1bc551a8-c9bb-4a5a-a8e6-c22456013582">
@@ -83,10 +87,13 @@ These models are connected with each other through foreign key relationships. Fo
 </div>
 
 
+
+
 * **Splash Screen**
 
   > - This screen appears exclusively for first-time users (newly signed up), introducing them the app's features.
   > - The app uses AI to analyze users' reviews and preferences, creating personalized tags for tailored recommendations.
+
 
 
 
@@ -112,7 +119,7 @@ After logging in to the app, you can navigate to the home page, search page, upl
   > - Photos of each reviews can be scrolled horizontally, and all reviews can be scrolled vertically. You can see larger image pop-up by clicking on each photo 
 
 
-#### User Profile page
+#### User Profile page, Edit Profile page
 
 <div style="display: flex">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/cb94c65e-d558-4b05-a5e8-b7c1c8b0d61f">
@@ -138,6 +145,9 @@ After logging in to the app, you can navigate to the home page, search page, upl
   > - In the edit profile page, you can either edit your profile image and one-line description, or log-out.
 
 
+
+
+
 #### Search Page
 
 <div style="display: flex">
@@ -154,6 +164,7 @@ After logging in to the app, you can navigate to the home page, search page, upl
   > - "유저" mode searches users by user id. All users containing the search text are shown.
   > - "태그" mode searches users by user tags. Unlike user id, tag must be exact match.
   > - "식당" mode searches posts by restaurant names. All posts about restaurants containing the search text are shown.
+
 
 
 
