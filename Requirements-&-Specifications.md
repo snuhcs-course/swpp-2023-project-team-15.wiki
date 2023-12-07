@@ -108,12 +108,12 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
         - **Then:** The user should start following the other user on his/her profile and see his/her posts at home feed.
     
 
-# Non-functional requirements
+# Non-functional Requirements
 
 - Secure Storage: Users' personal data will be encrypted when stored, and will not be accessible to third-parties without approval.
 - Secure Connection: Client will connect to server with HTTPS connection, ensuring all data exchanged is encrypted and secure.
 
-# User Interface requirements
+# User Interface Requirements
 
 
 <img width="3991" alt="EatAndTell_Wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/608543e9-baed-4b01-aac8-0ec54af39d4b">
