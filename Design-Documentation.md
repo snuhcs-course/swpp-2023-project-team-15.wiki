@@ -699,4 +699,5 @@ We plan to test 5 user stories for User Acceptance Testing. This stories are als
  * Updated Data Model, Backend Class Diagrams, Fronend Class Diagrams ( 29 Nov 2023 )
  * Updated Testing Plan, Backend API ( 3 Dec 2023 )
  * Updated Frotend View (Images and detailed descriptions) ( 7 Dec 2023 )
+ * Updated ML Accuracy Testing ( 8 Dec 2023 )
 
