@@ -670,7 +670,8 @@ Jetpack’s Composable functions used in all Screens is a modern toolkit for bui
  * Composable functions are declarative which is they describe what the UI should look like for a given state, rather than detailing the steps to construct the UI.
  * Composables are side-effect-free and only responsible for UI rendering based on the inputs they receive.
  
-Therefore, they don't contain logic that needs to be verified through unit tests. So, we tested through an integration test that verifies the interaction between different parts of our app using Compose Testing Library.
+#### Therefore, they don't contain logic that needs to be verified through unit tests. 
+So, we tested through an integration test that verifies the interaction between different parts of our app using Compose Testing Library.
 
 <img width="670" alt="Screenshot 2023-12-09 at 1 17 11 AM" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/144414644/ca6e9ba7-65fe-4f8b-8053-a8a4452ee787">
 
