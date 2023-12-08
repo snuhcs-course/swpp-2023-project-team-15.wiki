@@ -127,8 +127,8 @@ After logging in to the app, you can navigate to the home page, search page, upl
 <div style="display: flex">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/cb94c65e-d558-4b05-a5e8-b7c1c8b0d61f">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/9ff34aad-785d-468c-9574-d4a598dfe9a6">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/9476cdf7-ff51-4020-9a26-e2eecfa29dfa">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/6e899637-d734-4b58-83dd-e47697197ada">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/a0150812-8e85-4a50-8be1-b2b2933ee824">
 <img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/9476cdf7-ff51-4020-9a26-e2eecfa29dfa">
 </div>
 
