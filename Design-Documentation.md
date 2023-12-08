@@ -667,8 +667,8 @@ For Django app, we are using unittest library and django testing library for API
 **Figure. Overall Coverage Report**
 
 Jetpack’s Composable functions used in all Screens is a modern toolkit for building native UIs in Android. They don't need a unit test for the following reasons.
-     * Composable functions are declarative which is they describe what the UI should look like for a given state, rather than detailing the steps to construct the UI.
-     * Composables are side-effect-free and only responsible for UI rendering based on the inputs they receive.
+ * Composable functions are declarative which is they describe what the UI should look like for a given state, rather than detailing the steps to construct the UI.
+ * Composables are side-effect-free and only responsible for UI rendering based on the inputs they receive.
  
 Therefore, they don't contain logic that needs to be verified through unit tests. So, we tested through an integration test that verifies the interaction between different parts of our app using Compose Testing Library.
 
@@ -739,4 +739,6 @@ We plan to test 5 user stories for User Acceptance Testing. This stories are als
  * Updated Testing Plan, Backend API ( 3 Dec 2023 )
  * Updated Frotend View (Images and detailed descriptions) ( 7 Dec 2023 )
  * Updated ML Accuracy Testing ( 8 Dec 2023 )
+ * Updated Unit Testing & Integration Testing ( 9 Dec 2023 )
+
 
