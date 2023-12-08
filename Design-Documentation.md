@@ -76,13 +76,12 @@ These models are connected with each other through foreign key relationships. Fo
 
 #### Splash Screen
 
-
 <div style="display: flex">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/1bc551a8-c9bb-4a5a-a8e6-c22456013582">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/1262084d-01d0-441c-940b-61a1be11cae5">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/55ac3a7a-d937-400b-b21b-a5629e172e92">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/f2c33ed8-a422-4c66-bf3a-8faadc754bbb">
-<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/fdf33f6e-fb17-4982-b3b4-c0a8b0bdc6ab">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/5055e863-e251-4f9b-ba4a-830b4708f7ab">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/e4a74652-3705-449d-b7e9-74645986c212">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/62f3b04a-3a7c-465a-809d-5f0afd1c7896">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/60e98f27-6223-44bf-a35a-2ce511c7fa6f">
+<img width="280" alt="api" src="https://github.com/snuhcs-course/swpp-2023-project-team-15/assets/89760986/f403c1db-a3e6-4df2-900a-4429e8c32e56">
 
 </div>
 
