@@ -137,12 +137,12 @@ After logging in to the app, you can navigate to the home page, search page, upl
 
 * **User Profile Page**
 
-  > - This is the user profile page. It provides 1) profile information and 2) two types of feed for the user.
-  > - Aside the profile, there are follower and following information, and clicking on them shows list of followers and followings respectively. Also, there is "프로필 편집" button that triggers navigation to the edit profile page.
+  > - This is the user profile page. It provides 1) profile information and 2) two types of feed for the user. There are MY feed for posted reviews, and LIKED feed for saving reviews you pressed Like.
+  > - Aside the profile, there are follower and following information, and clicking on them shows list of followers and followings respectively. Also, there is "프로필 편집" button that triggers navigation to the edit profile page. 
   > - Personalized tags for each users are displayed below. If the user clicks the "태그 갱신" button under the tags, personalized tags based on the user's reviews will be updated.
-  > - Finally, you can scroll vertically to see reviews posted by the user.
+  > - If this is profile of another user, there is follow toggle button instead of "프로필 편집", showing following status. Also, only posted reviews can be seen, not liked. Lastly, there will be no "태그 갱신" button.
+  > - Finally, you can scroll vertically to see reviews.
   > - You can navigate to search page, upload page, and home page using the bottom navigation bar.
-
 
 
 * **Edit Profile Page**
