@@ -2,15 +2,20 @@
  * First Draft ( 2 Oct 2023 )
  * Updated user stories ( 12 Nov 2023 )
  * Updated Non-functional requirements, User Interface requirements ( 3 Dec 2023 )
+ * Updated Project Abstract and Customer ( 10 Dec 2023 )
 
 # About our project
 
 ## Project Abstract
 
-As the dining culture advances, there is a growing demand for recording and sharing one's dining experiences and favorite restaurants. Our app, EatAndTell, is a restaurant review-dedicated social networking service (SNS) where users can easily share and record reviews of restaurants with photos and ratings. Liked reviews can be marked with a thumbs-up icon. Additionally, by analyzing the preferences in user reviews, the app provides personalized tags for each user, allowing them to discover tastes they may not have been aware of. In the personal profile tab, users can neatly organize and see the reviews they have left. In the main tab, a personalized recommendation feed based on user tags is provided, including those of users they follow. If more information beyond the feed is needed, in addition to the basic restaurant search function, users can easily search for others with similar tastes using user tags. In other words, they can follow users with similar preferences or those who upload high-quality reviews. Now, there's no need to agonize over choosing a restaurant; enjoy a personalized feed through our app and experience a more exciting dining culture!
+As the dining culture advances, there is a growing demand for recording and sharing one's dining experiences and favorite restaurants. Despite the availability of many restaurant review services, finding a restaurant review that aligns with your personal taste remains challenging. 
+
+Our app, EatAndTell is a restaurant review-dedicated social networking service (SNS), motivated by the lack of personalization in existing restaurant review services. Just simply write restaurant reviews! Based on your reviews, our app creates **tags** for you to capture your taste. Tags are keywords representing each user’s tastes based on their reviews. You can check them out on your profile; we will discover tastes that you may not have been aware of. By tags, our app provides a personalized recommendation feed, offering restaurant reviews that you would be interested in. An independent feed consisting of review of users you follow is also provided. You can easily find and follow friends by searching for users with similar tags with you. With EatAndTell, enjoy a best-fit SNS tailored to your personal tastes and enhance your dining quality!
+
 
 ## Customer
-Our target involves everyone who wants to personalize their dining experience and find like-minded friends by sharing their food tastes.
+Our target involves everyone who wants to record and search for restuarant reviews.
+More specifically, we target customers who want to personalize their dining experience and find like-minded friends by sharing their food tastes.
 
 ## Competitive Landscape
 Our app can share reviews from reliable users, which we follow, and can easily upload food-specialized reviews based on our app’s template. Also, we will provide user tags to make users find similar users and refer to their reviews with ease. These characteristics personalizes users’ dining experiences.
