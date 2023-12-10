@@ -1,7 +1,7 @@
 ## Revision History
- * First Draft ( Oct 2, 2023 )
- * Updated user stories ( Nov 12, 2023 )
- * Updated Non-functional requirements, User Interface requirements ( Dec 3, 2023 )
+ * First Draft ( 2 Oct 2023 )
+ * Updated user stories ( 12 Nov 2023 )
+ * Updated Non-functional requirements, User Interface requirements ( 3 Dec 2023 )
 
 # About our project
 
