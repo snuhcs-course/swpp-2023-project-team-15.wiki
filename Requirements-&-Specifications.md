@@ -1,3 +1,8 @@
+## Updates
+
+ * Updated user stories ( Nov 12, 2023 )
+ * Updated Non-functional requirements, User Interface requirements ( Dec 3, 2023 )
+
 # About our project
 
 ## Project Abstract
@@ -120,7 +125,4 @@ Extensions (error scenarios) | 2a. Account is not registered or password is inco
 
 Figma prototype: https://www.figma.com/proto/8zNLVGvZhxlhT5SNPVvrBg/Android_app?page-id=89%3A231&type=design&node-id=89-497&viewport=836%2C549%2C0.47&t=KpKUYV9efdzoGRqC-1&scaling=min-zoom&starting-point-node-id=89%3A497&mode=design
 
-## Updates
 
- * Updated user stories ( Nov 12, 2023 )
- * Updated Non-functional requirements, User Interface requirements ( Dec 3, 2023 )
