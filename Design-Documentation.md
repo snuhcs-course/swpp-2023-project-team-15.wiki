@@ -1,6 +1,7 @@
 # System Design
 
 ## Revision History
+ * First Draft ( 2 Oct 2023 )
  * Testing Plan revised, Added Frontend Views : Landing, Log-In, Sign Up, Home, Upload, Profile, Update Backend API ( 21 Oct 2023 )
  * Updated Design Documentation ( 30 Oct 2023 )
  * Added Search page, updated Upload, Profile ( 5 Nov 2023 )
