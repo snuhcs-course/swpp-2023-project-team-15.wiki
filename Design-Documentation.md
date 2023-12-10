@@ -1,5 +1,3 @@
-# System Design
-
 ## Revision History
  * First Draft ( 2 Oct 2023 )
  * Testing Plan revised, Added Frontend Views : Landing, Log-In, Sign Up, Home, Upload, Profile, Update Backend API ( 21 Oct 2023 )
@@ -14,6 +12,8 @@
  * Updated ML Accuracy Testing ( 8 Dec 2023 )
  * Updated Unit Testing & Integration Testing ( 9 Dec 2023 )
 
+
+# System Design
 
 ## System Architecture
 
