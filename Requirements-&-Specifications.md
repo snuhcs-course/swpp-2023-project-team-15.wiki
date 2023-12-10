@@ -1,4 +1,4 @@
-## Updates
+## Revision History
 
  * Updated user stories ( Nov 12, 2023 )
  * Updated Non-functional requirements, User Interface requirements ( Dec 3, 2023 )
